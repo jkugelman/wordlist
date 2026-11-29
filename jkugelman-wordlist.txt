@@ -12048,6 +12048,7 @@ bite at;40
 bite down;50
 bite into;40
 bite me;60
+bite my shiny metal ass;60
 bite on;40
 bite one's head off;60
 bite one's tongue;50
@@ -12712,6 +12713,7 @@ Blue Man Group;60
 Blue Meanie;60;Music-hating creature in the film "Yellow Submarine"
 Blue Meanies;60;Music-hating creatures in the film "Yellow Submarine"
 Blue Moon Odom;50;Pitcher "Blue Moon" Odom (active 1964-76)
+Blue Mosque;60
 Blue Mountain;50
 blueness;30
 blue note;60
@@ -16537,6 +16539,8 @@ candy coating;50
 candy-coats;50
 candy corn;60
 candy corns;50
+Candy Crush;60
+Candy Crush Saga;60
 candy egg;50
 candy eggs;50
 candy floss;60
@@ -16830,6 +16834,8 @@ caping for;40;Fiercely defending, slangily
 Capistrano;50;San Juan Capistrano, where the swallows return
 capital A;40
 capital A's;40
+capital asset;50
+capital assets;50
 capital B;40
 capital B's;40
 capital C;40
@@ -16858,6 +16864,7 @@ capital N;40
 capital N's;40
 capital O;40
 capital of Afghanistan;20
+capital of Alaska;20
 capital of Arkansas;20
 capital of India;20
 capital of Oregon;20
@@ -18127,6 +18134,8 @@ celebrity appearance;60
 celebrity appearances;60
 celebrity cameo;60
 celebrity cameos;60
+celebrity crush;60
+celebrity crushes;60
 celebrity roast;60
 celebrity roasts;60
 celebrity sex pass;60
@@ -23774,15 +23783,37 @@ crusading for;40
 crusado;20;Old Portuguese coin
 crusados;20
 Crushcrushcrush;40;Paramore single
+crushed ego;60
+crushed egos;60
+crushed hard;60
+crushed hard on;60
 crushed it;60
+crushed leather;60
+crushed leather sofa;50
+crushed leather sofas;50
 crushed on;40
+crushed one's spirit;60
+crushed pineapple;50
 crushed tomatoes;50
+crushes hard;60
+crushes hard on;60
 crushes it;60
 crushes on;40
+crushes one's spirit;60
+crush hard;60
+crush hard on;60
+crushing hard;60
+crushing hard on;60
 crushing it;60
 crushing on;40
+crushing one's spirit;60
+crushing remark;50
+crushing remarks;50
+crushing victories;50
+crushing victory;50
 crush it;60
 crush on;40
+crush one's spirit;60
 Crusoe;50;Robinson Crusoe, castaway
 Crustacea;30;Class of arthropods
 crustal;40
@@ -26906,6 +26937,8 @@ dig into;40
 DiGiorno;50;Frozen pizza brand
 digital addict;50
 digital art;60
+digital assistant;60
+digital assistants;60
 digital content;50
 digitalin;30;Drug
 digitalize;30
@@ -36011,6 +36044,8 @@ first and inches;60
 first and last;60
 first and long;60
 first and ten;60
+first ascent;60
+first ascents;60
 first base;50
 first base coach;60
 first base coaches;60
@@ -38058,6 +38093,8 @@ from the bottom of one's heart;50
 from the hip;60
 from where I stand;60
 from zero to sixty;60
+frontal assault;50
+frontal assaults;50
 frontal cortex;50
 frontal nudity;60
 Frontalot;40;MC Frontalot, nerdcore rapper
@@ -38340,6 +38377,8 @@ full dress uniform;60
 full dress uniforms;60
 Fullerton;40;Orange County city
 full force;60
+full frontal assault;50
+full frontal assaults;50
 full gainer;60
 full gainers;60
 full house;60
@@ -39483,6 +39522,7 @@ gene mapping;60
 gene maps;60
 Genentech;50
 genera;40;Genuses
+general assemblies;50
 General Assembly;50
 generale;30
 general edition of book;20
@@ -42483,6 +42523,7 @@ government bonds;50
 government cheese;50
 government of a locality;20
 Governor Moonbeam;50
+governor of Alaska;20
 governor of Oregon;20
 governor of Texas;20
 gov't;40
@@ -42801,13 +42842,19 @@ graveyard;50
 graveyards;50
 gravida;40;Pregnancy stat
 graving;40
+gravitational assist;60
+gravitational assists;60
 gravitational field;50
 gravitational force;50
 gravitational forces;50
 gravitational redshift;60
+gravitational slingshot;60
+gravitational slingshots;60
 gravitational well;60
 gravitational wells;60
 gravity;50
+gravity assist;60
+gravity assists;60
 gravity-defying;60
 Gravity's;40;"Gravity's Rainbow," Pynchon novel
 gravity well;60
@@ -46708,6 +46755,8 @@ highrise hotel;50
 highrise hotels;50
 high roller;50
 high rollers;50
+high school crush;60
+high school crushes;60
 high school job;50
 high school jobs;50
 high school prom;50
@@ -47506,6 +47555,7 @@ home plate umpires;60
 home plate umps;60
 home price;50
 home prices;50
+Homer, Alaska;50
 Homer Dome;50
 home reno;60
 home renos;60
@@ -49220,6 +49270,8 @@ ice cream sandwich;60
 ice cream sandwiches;60
 ice cream vendor;50
 ice cream vendors;50
+ice crusher;50
+ice crushers;50
 ice cube tray;50
 ice cube trays;50
 ice dance;50
@@ -54671,6 +54723,8 @@ jump through hoops;60
 Jun.;40;June
 June;50;Sixth month, or a common first name
 Juneau;50;Capital of Alaska
+Juneau, Alaska;60
+Juneau Alaska;0
 Juneauite;40;Alaska capital resident
 Juneauites;40;Juneau residents
 June bug;60
@@ -55341,6 +55395,7 @@ Kea;30;Mauna Kea, Hawaiian volcano
 Keach;40
 Keagan;40
 Keala;40;Keala Settle, "The Greatest Showman" actress
+Keala Settle;40;British-American actress and singer
 Kean;40;Edmund Kean, English tragedian / Thomas Kean, NJ governor
 Keane;40;Bil Keane of "Family Circus"
 Keanes;20
@@ -55620,6 +55675,8 @@ Kempe;40;Margery Kempe, medieval mystic and memoirist
 Kemper;40;Ellie Kemper, "Unbreakable Kimmy Schmidt" star
 ken;50
 Kenai;40;Alaskan peninsula and city
+Kenai, Alaska;40
+Kenai Alaska;0
 Kenan;50;Comedian Thompson
 Kendal;40;Town in England's Lake District
 Kendall;50;Kendall Jenner, model / Kendall Roy of "Succession"
@@ -55796,6 +55853,8 @@ ketch;30;Ship type
 Ketcham;40;Hank Ketcham, "Dennis the Menace" creator
 ketches;30
 Ketchikan;40;Alaskan port city
+Ketchikan, Alaska;40
+Ketchikan Alaska;0
 Ketchum;40;Ash Ketchum, Pokemon trainer
 Ketel;40;Ketel One vodka
 keto;50
@@ -69006,6 +69065,8 @@ my stars;50
 Mysterians;40;Question Mark and the ___ ("96 Tears" band), 1957 Japanese sci-fi film "The ___"
 Mysterio;40;Rey Mysterio, masked wrestler / Spider-Man villain
 Mysterium;40;"O Magnum Mysterium" motet
+Mystery, Alaska;50
+Mystery Alaska;0
 Mystery Science Theater;60
 MythBusters;50;Discovery Channel science show
 mythological god;0
@@ -91552,6 +91613,8 @@ sextupled;50
 sextuples;50
 Sextus;40;Sextus Empiricus, skeptic philosopher
 sexual activity;60
+sexual assault;10
+sexual assaults;10
 sexual behavior;60
 sexual congress;50
 sex up;60
@@ -93550,6 +93613,8 @@ sit in traffic;50
 sit it;20
 Sitka;40
 Sitka, AK;30
+Sitka, Alaska;50
+Sitka Alaska;0
 sit near;40;Green paint
 sit next to;40
 sit next to me;50
@@ -93715,6 +93780,8 @@ Skagerrak;40;Strait between Norway and Denmark
 Skaggs;40;Ricky Skaggs, bluegrass musician
 skags;30
 Skagway;40;Alaska town of Klondike gold rush fame
+Skagway, Alaska;40
+Skagway Alaska;0
 Skai;30;Disney actress Skai Jackson
 skald;30;Old Norse poet
 skalds;30
@@ -106836,6 +106903,7 @@ tranny;10
 Tranquillitatis;40;Mare Tranquillitatis, the moon's Sea of Tranquility
 transactor;30
 transactors;30
+trans-Alaska;50
 trans allegories;60
 trans allegory;60
 trans allies;60
@@ -110960,6 +111028,7 @@ Vitti;40;Monica Vitti, Italian actress
 Vittorio;40;Vittorio De Sica, "Bicycle Thieves" director
 Vitus;30;Patron saint of dancers
 Viv;40
+Viva Las Vegas;60
 Vivaldi;50;Antonio Vivaldi, "The Four Seasons" composer
 vivaria;40;Aquaria or terraria
 Vivarin;30;Caffeine pill brand
