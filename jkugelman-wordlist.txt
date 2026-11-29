@@ -8519,6 +8519,11 @@ back-of-the-envelope calculations;60
 back of the line;60
 back of the neck;50
 back on the horse;60
+back order;60
+back ordered;60
+back-ordered;60
+back ordering;60
+back orders;60
 back pocket;50
 back rent;50
 backrest;50
@@ -16127,6 +16132,7 @@ called one's bluff;60
 called out to;40
 called the shots;60
 called to;40
+called to order;60
 called up;40
 Callender;40;Marie Callender, pie chain namesake
 Callender's;40;Marie Callender's, pie restaurant chain
@@ -16161,6 +16167,7 @@ calling station;60
 calling stations;60
 calling the shots;60
 calling to;40
+calling to order;60
 calling up;40
 call in sick;60
 calliope;50
@@ -16217,12 +16224,14 @@ calls out to;40
 calls the shots;60
 calls to;40
 calls to arms;50
+calls to order;60
 calls up;40
 call the police;60
 call the shots;60
 call to;40
 call to arms;50
 call toll-free;60
+call to order;60
 Callum;40;Callum Turner, British actor
 call up;40
 calm before the storm;60
@@ -16358,6 +16367,7 @@ came to blows;50
 came to earth;50
 came to mind;50
 came to one's senses;50
+came to order;60
 came to see;50
 came to the rescue;50
 came under attack;50
@@ -18066,6 +18076,8 @@ CDV;20
 CDVI;20
 CDX;20
 CDXXI;20
+cease and desist order;60
+cease and desist orders;60
 Cebu;30;Philippine city and island
 Cebuano;40;Philippine language
 Cebu City;40
@@ -21537,6 +21549,7 @@ comes to blows;50
 comes to earth;50
 comes to mind;50
 comes to one's senses;50
+comes to order;60
 comes to see;50
 comes to the rescue;50
 comes under attack;50
@@ -21554,6 +21567,7 @@ come-to-Jesus talk;60
 come-to-Jesus talks;60
 come to mind;50
 come to one's senses;50
+come to order;60
 come to see;50
 come to the rescue;50
 come under attack;50
@@ -21620,6 +21634,7 @@ coming to blows;50
 coming to earth;50
 coming to mind;50
 coming to one's senses;50
+coming to order;60
 coming to see;50
 coming to the rescue;50
 coming under attack;50
@@ -31676,7 +31691,7 @@ emono;20
 emo rap;60
 emo rock;60
 Emory;40;Emory University, in Atlanta
-emos;40
+emos;50
 emoter;50
 emoters;50
 emoticon;50
@@ -39191,11 +39206,13 @@ gauzes;30
 gauzy;30
 gave 110%;60
 gave a black eye;60
+gave a direct order;60
 gave a dirty look;60
 gave a hand;50
 gave air to;40
 gave a lift;50
 gave a new lease on life;60
+gave an order;50
 gave a piece of one's mind;60
 gave a say;50
 gave a say to;40
@@ -40664,12 +40681,14 @@ Giuseppe;50;Giuseppe Garibaldi, Italian unifier / common Italian name
 Givaudan;40;Swiss flavors and fragrances giant
 give 110%;60
 give a black eye;60
+give a direct order;60
 give a dirty look;60
 give a dog a bone;60
 give a hand;50
 give air to;40
 give a lift;50
 give a new lease on life;60
+give an order;50
 give a piece of one's mind;60
 give a say;50
 give a say to;40
@@ -40708,11 +40727,13 @@ give one's best;60
 Giverny;40;French village of Monet's garden
 gives 110%;60
 gives a black eye;60
+gives a direct order;60
 gives a dirty look;60
 gives a hand;50
 gives air to;40
 gives a lift;50
 gives a new lease on life;60
+gives an order;50
 gives a piece of one's mind;60
 gives a say;50
 gives a say to;40
@@ -40753,11 +40774,13 @@ give you the runaround;20
 give zero fucks;10
 giving 110%;60
 giving a black eye;60
+giving a direct order;60
 giving a dirty look;60
 giving a hand;50
 giving air to;40
 giving a lift;50
 giving a new lease on life;60
+giving an order;50
 giving a piece of one's mind;60
 giving a say;50
 giving a say to;40
@@ -44941,7 +44964,8 @@ Harryette;40;Harryette Mullen, poet
 Harryhausen;50;Ray Harryhausen, stop-motion animation pioneer
 Harry Mack;60;Freestyle rapper
 Harry O;30;Harry O, ABC detective series 1974-76
-Harry Potter and the Order of the Phoenix;10;Harry Potter
+harrypotterandtheorderofthepho;0
+Harry Potter and the Order of the Phoenix;10
 Harry Potter and the Sorcerer's Stone;10
 Harry's;40;Razor brand, or Harry Styles' "Harry's House"
 Harry Winston;60;Jeweler
@@ -51678,6 +51702,7 @@ ion thruster;60
 ion thrusters;60
 ioo;20
 -ior;30;Suffix [rare]
+I order you;50
 iOS;40
 IOU;50
 IOUs;50;Debt markers
@@ -55384,6 +55409,7 @@ keeping close to;40
 keeping from;40
 keeping in;40
 keeping in line;50
+keeping in order;50
 keeping in the loop;60
 keeping it in-house;60
 keeping it PG;60
@@ -55414,6 +55440,7 @@ keeping one's shirt on;50
 keeping one's side of the bargain;50
 keeping one's word;50
 keeping on ice;60
+keeping order;50
 keeping pace;50
 keeping pace with;50
 keeping secret;60
@@ -55422,6 +55449,7 @@ keeping tabs;50
 keeping tabs on;50
 keeping to;40
 keep in line;50
+keep in order;50
 keep in the loop;60
 keep it a secret;50
 keep it in-house;60
@@ -55458,6 +55486,7 @@ keep one's shirt on;50
 keep one's side of the bargain;50
 keep one's word;50
 keep on ice;60
+keep order;50
 keep-out sign;60
 keep-out signs;60
 keep pace;50
@@ -55475,6 +55504,7 @@ keep secrets;50
 keeps from;40
 keeps in;40
 keeps in line;50
+keeps in order;50
 keeps in the loop;60
 keeps it in-house;60
 keeps it PG;60
@@ -55505,6 +55535,7 @@ keeps one's shirt on;50
 keeps one's side of the bargain;50
 keeps one's word;50
 keeps on ice;60
+keeps order;50
 keeps pace;50
 keeps pace with;50
 keeps secret;60
@@ -55671,6 +55702,7 @@ kept close to;40
 kept from;40
 kept in;40
 kept in line;50
+kept in order;50
 kept in the loop;60
 kept it in-house;60
 kept it PG;60
@@ -55701,6 +55733,7 @@ kept one's shirt on;50
 kept one's side of the bargain;50
 kept one's word;50
 kept on ice;60
+kept order;50
 kept pace;50
 kept pace with;50
 kept secret;60
@@ -55798,6 +55831,8 @@ key advantages;50
 Key and Peele;60
 KeyBank;40;Cleveland-based bank
 Keybase;40;Encryption and identity app
+keybind;50
+keybinds;50
 Keyboard Cat;60
 keyboard cat;0
 keyboard macro;50
@@ -61984,6 +62019,8 @@ luncheon meetings;50
 luncher;40
 lunchers;40
 lunch money;60
+lunch order;50
+lunch orders;50
 lunch parties;50
 lunch party;50
 Lund;40;Ilsa Lund from "Casablanca"
@@ -63792,6 +63829,7 @@ march in;40
 marching in;40
 marching machine;60;Percussion instrument
 marching on;40
+marching order;50
 march on;40
 Marcia;50;Common given name ("Marcia, Marcia, Marcia!")
 Marciano;50;Rocky Marciano, undefeated heavyweight champ
@@ -71232,6 +71270,7 @@ nopal;20;Cactus
 nopales;20;Cacti
 no-par stock;50
 no-par stocks;50
+no particular order;50
 no-par value;50
 no-par-value stock;50
 no-par-value stocks;50
@@ -72789,6 +72828,8 @@ office supplies;50
 office supply;50
 office supply store;50
 office supply stores;50
+official order;50
+official orders;50
 official pronouncer;50
 official pronouncers;50
 official stories;60
@@ -73580,6 +73621,7 @@ on aux;50
 on a visa;40
 on a visit;30
 on a wire;30
+on back order;60
 on-ball;40
 on being;30
 On Beyond Zebra;60;Dr. Seuss book
