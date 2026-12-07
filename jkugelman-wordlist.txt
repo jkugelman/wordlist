@@ -81332,6 +81332,7 @@ Progresso;50;Soup brand
 Progresso soup;50
 prog rock;60
 pro hockey;50
+Project Acoustic Kitty;60;1960s CIA project to use cats for spying
 Project Hail Mary;60
 Project X;50;Fictional weapon in "Atlas Shrugged"
 projet;30;Draft of a proposed measure or treaty
