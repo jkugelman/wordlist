@@ -12225,6 +12225,7 @@ Blackmun;40;Harry Blackmun, justice who wrote Roe v. Wade
 black operations;50
 Black Parade;60
 Blackpink;50;K-pop girl group
+Black Plague;60
 Blackpool;40;English seaside resort town
 black rhino;50
 black rhinoceros;50
@@ -34974,6 +34975,7 @@ fear is the mind-killer;60
 fearless leader;50
 fearless leaders;50
 fearmonger;60
+Fear of a Black Planet;60
 fear of God;60
 fear of needles;50
 Fearow;40;Pokémon
