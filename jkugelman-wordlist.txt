@@ -1253,6 +1253,7 @@ A Cottage for Sale;50;Popular song first published in 1929
 a couple;30
 a court for wills and estates;0
 a-courtin';20
+Acoustic Kitty;60;1960s CIA project to use cats for spying
 AC outlet;30
 AC outlets;30
 acquire land;20;Green paint
@@ -46711,12 +46712,26 @@ high as a kite;60
 high as fuck;10
 high C;40
 high-carbon steel;60
+high-ceilinged;50
+high chair;50
+highchair;50
+high chairs;50
+highchairs;50
 High Church;50
 high church;0
 high-concept;60
 high council;50
 high councils;50
+high crimes and misdemeanors;60
+high definition;60
+high-definition television;60
+high-definition televisions;60
+high-definition TV;60
+high-definition TVs;60
+high-definition video;60
 high demand;50
+high drama;60
+high dramas;50
 high Earth orbit;50
 high Earth orbits;50
 high-energy;60
@@ -74429,6 +74444,7 @@ operated on;40
 operate on;40
 operates on;40
 operating on;40
+Operation Acoustic Kitty;60;1960s CIA project to use cats for spying
 Operation Paperclip;60;Secret post-WWII program hat brought more than 1,600  scientists, engineers, and technicians from former Nazi Germany to the U.S. between 1945 and 1959
 Operation Petticoat;50;1959 World War II submarine comedy film
 opercula;30;Botany word
@@ -107826,8 +107842,12 @@ tubules;40
 Tuca;40;"Tuca & Bertie" toucan
 Tucci;50;Stanley Tucci, actor
 Tuchman;40;Barbara Tuchman, "The Guns of August" historian
+tuck and roll;60
+tucked and rolled;50
 tucket;20
 tuckets;20
+tucking and rolling;50
+tucks and rolls;50
 Tucson;50;Arizona city
 Tucson, AZ;30
 tuctions;30
