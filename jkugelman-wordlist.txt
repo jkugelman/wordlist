@@ -102567,6 +102567,7 @@ tercets;30;Three lines of verse
 terebinth;30;Turpentine tree
 teredo;20;Termite of the sea
 Terence;50;Common first name
+Terence Tao;60;Mathematician
 te reo;30;The Māori language
 te reo Māori;40;Eastern Polynesian language
 te reo Maori;0
@@ -102644,6 +102645,7 @@ terror-struck;60
 Terry Gross;50
 Terry's;40
 Terrys;30;Plural name
+Terry Tao;60;Mathematician
 tertial;30;Feather adjective
 tertian;30
 tertiary color;50
