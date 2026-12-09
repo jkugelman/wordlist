@@ -4373,8 +4373,10 @@ anagoge;20;<Something to do with scriptural interpretation>
 anagoges;20;<Something to do with scriptural interpretation>
 Anaheim;50;California city, home of Disneyland
 Anaheim, CA;30
-Anaïs;40;Diarist and erotica writer Anaïs Nin
+Anaïs;40;Diarist and erotica writer Anaïs Nin / "Hadestown" singer-songwriter Anaïs Mitchell
 Anais;0
+Anaïs Mitchell;50;"Hadestown" singer-songwriter
+Anais Mitchell;0
 Anaïs Nin;50;Diarist and erotica writer
 Anais Nin;0
 Anakin;50;Anakin Skywalker, "Star Wars" character
@@ -44163,7 +44165,7 @@ had enough, or are you thirsty for more?;60
 Hader;40;Bill Hader, "SNL" alum and "Barry" star
 Haderach;40;Kwisatz Haderach, the "Dune" messiah
 Hades;50;Greek god of the underworld
-Hadestown;50;Tony-winning musical
+Hadestown;60;Tony-winning musical
 had every intention;60
 had every intention of;50
 had eyes for;50
