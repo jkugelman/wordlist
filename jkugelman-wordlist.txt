@@ -63143,6 +63143,9 @@ make me;60
 make me understand;60
 make nice;60
 make noises;50
+make no mistake;60
+make no mistake about it;60
+make no mistakes;60;Jokey AI instruction
 make no sense;60
 make off;30
 make one's bed;50
