@@ -15761,6 +15761,7 @@ Byelorussian;40;Belarusian, formerly
 Byelorussians;40;Belarusians, old-style
 Byer;40;Nicole Byer, comedian and "Nailed It!" host
 Byers;40;"Stranger Things" family name
+by feel;50
 bygone era;50
 Byington;40;Vanderbilt basketball coach Mark Byington
 by jiminy;50
@@ -16779,6 +16780,7 @@ can you believe it;60
 can you dig it;50
 can you do anything right?;60
 can you do that?;60
+Can You Feel the Love Tonight;60;1994 single by Elton John
 can you fill me in?;60
 can you handle this?;50
 can you handle this;0
@@ -24078,6 +24080,7 @@ cumbrous;40;Cumbersome, literary
 Cumhaill;40;Fionn mac Cumhaill, Irish mythological hero
 Cumming;40;Alan Cumming, actor
 Cummings;50;E. E. Cummings, lowercase poet
+Cum On Feel the Noize;60;1973 single by Slade
 Cumorah;40;Hill Cumorah, Book of Mormon site
 Cunard;40;Ocean liner company
 cuneate;20;Wedge-shaped, in botany/anatomy
@@ -26828,6 +26831,8 @@ did up;50
 did we?;30
 did what was right;60
 did you catch that;60
+did you feel that?;60
+did you feel that;0
 did you hear?;60
 did you hear;0
 did you hear that?;60
@@ -35132,21 +35137,26 @@ feed the kitty;50
 feed to;40
 feed upon;50
 feeinto;0
+feel ambivalent;50
 Feeld;40;Dating app
 feel for;50
 feel free to say no;60
 feel funny;50
 feel heard;60
+feel helpless;50
 feel homesick;50
 feelin';40;"Feelin' Groovy"
 Feelin';0
+feeling ambivalent;50
 feeling cute, might delete later;60
 feeling down;50
 feeling for;50
 feeling funny;50
 feeling heard;60
+feeling helpless;50
 feeling homesick;50
 feeling in one's bones;60
+feeling in one's gut;60
 feeling it in one's bones;60
 feeling left out;50
 feeling like a fool;50
@@ -35158,6 +35168,7 @@ feeling sad;40
 feeling seen;50
 feeling sick;40
 feeling small;50
+feeling superior;50
 feeling ten feet tall;60
 feeling the burn;60
 feeling the heat;60
@@ -35166,6 +35177,7 @@ feeling under the weather;60
 feeling up to;50
 feeling up to it;60
 feel in one's bones;60
+feel in one's gut;60
 feel it in one's bones;60
 feel left out;50
 feel like a fool;50
@@ -35176,13 +35188,16 @@ feel off;50
 feel one's pain;60
 feel right at home;60
 feel sad;40
+feels ambivalent;50
 feel seen;60
 feels for;50
 feels funny;50
 feels heard;60
+feels helpless;50
 feels homesick;50
 feel sick;40
 feels in one's bones;60
+feels in one's gut;60
 feels it in one's bones;60
 feels left out;50
 feels like a fool;50
@@ -35194,11 +35209,13 @@ feels sad;40
 feels seen;60
 feels sick;40
 feels small;50
+feels superior;50
 feels ten feet tall;60
 feels the burn;60
 feels the heat;60
 feels the love;60
 feels under the weather;60
+feel superior;50
 feels up to;50
 feels up to it;60
 feel ten feet tall;60
@@ -35278,12 +35295,15 @@ felonries;40
 felonry;40
 felos de se;20
 Felson;40;Fast Eddie Felson, "The Hustler" pool shark
+felt ambivalent;50
 felt cute might delete later;60
 felt for;50
 felt funny;50
 felt heard;60
+felt helpless;50
 felt homesick;50
 felt in one's bones;60
+felt in one's gut;60
 felt it in one's bones;60
 felt left out;50
 felt like a fool;50
@@ -35297,6 +35317,7 @@ felt sad;40
 felt seen;60
 felt sick;40
 felt small;50
+feltsuperior;50
 felt ten feet tall;60
 felt the burn;60
 felt the heat;60
@@ -40156,6 +40177,7 @@ gets tan;40
 gets the ax;60
 gets the axe;60
 gets the creative juices flowing;60
+gets the feel of;50
 gets the green light;60
 gets the hint;60
 gets the ick;60
@@ -40184,6 +40206,7 @@ getters;40
 get the ax;60
 get the axe;60
 get the creative juices flowing;60
+get the feel of;50
 get the green light;60
 get the hint;60;Finally notice a subtle cue
 get the ick;60
@@ -40320,6 +40343,7 @@ getting tan;40
 getting the ax;60
 getting the axe;60
 getting the creative juices flowing;60
+getting the feel of;50
 getting the green light;60
 getting the hint;60
 getting the ick;60
@@ -42483,6 +42507,7 @@ gotten on in the world;60
 gotten on one's high horse;60
 gotten owned;60
 gotten swole;60
+gotten the feel of;50
 gotten the runaround;60
 gotten the wrong idea;60
 gotten to the bottom of;60
@@ -42492,6 +42517,7 @@ Gottfried;50;Gilbert Gottfried, comedian / Gottfried Leibniz, mathematician
 got the ax;60
 got the axe;60
 got the creative juices flowing;60
+got the feel of;50
 got the green light;60
 got the hint;60
 got the ick;60
@@ -48407,6 +48433,8 @@ How Do I Make You;50;1980 single by Linda Ronstadt
 how do you;20
 how do you do, fellow kids?;60
 how do you do fellow kids;0
+how do you feel?;60
+how do you feel;0
 how do you like that?;60
 how do you like that;0
 how do you like them apples?;60
@@ -49712,7 +49740,9 @@ I feel it in my bones;60
 I Feel Pretty;60
 I feel seen;60
 I feel silly;60
+I feel so bad;60
 I feel ya;60
+I feel you;60
 if elected;60
 if-else statement;60
 if-else statements;60
@@ -63147,6 +63177,7 @@ make no mistake;60
 make no mistake about it;60
 make no mistakes;60;Jokey AI instruction
 make no sense;60
+make nothing of it;60
 make off;30
 make one's bed;50
 make one's bed and lie in it;50
@@ -95597,6 +95628,7 @@ some things you never get used to;60
 something to go on;60
 Something Wicked This Way Comes;60
 something wrong;60
+sometimes you feel like a nut, sometimes you don't;60;Jingle for Almond Joy and Mounds
 somewhen;40
 somewhere along the line;60
 Sominex;40;Antihistamine brand
@@ -102274,6 +102306,7 @@ telling on;40
 telling tales of school;60
 telling to;40
 tell it to the judge;60
+tell me how you really feel;60
 tell me more;60
 tell me the truth;60
 tell me what to do;60
@@ -104391,7 +104424,9 @@ The Waste Land;60
 The Watts 103rd Street Rhythm Band;50;Charles Wright & the Watts 103rd Street Rhythm Band
 the Watusi;40
 the wave;50
+The Way I Feel About You;50;1991 single by Karyn White
 The Way of Water;60;Avatar 2
+The Way You Make Me Feel;50;1987 single by Michael Jackson
 The WB;40
 the weed;30;Tobacco, to Brits
 The Weeknd;60;The Weeknd, singer-songwriter and 2021 Super Bowl halftime show
@@ -109405,6 +109440,8 @@ until one's dying day;50
 until recently;50
 untimes Chicagos;0
 Untitled Action Bronson Show;50
+Untitled (How Does It Feel);50;2000 single by D'Angelo
+Untitled How Does It Feel;0
 Untouchables;50;Eliot Ness's squad
 untrained eye;50
 untwist;50
@@ -115569,6 +115606,7 @@ ya don't say;60
 Yad Vashem;40;Israeli Holocaust memorial
 Yaeji;40;Korean American DJ and singer
 Yael;40;Yael Naim, "New Soul" singer
+ya feel me;60
 ya got me;60
 yah;40
 ya hear?;50
@@ -116249,6 +116287,8 @@ you do that;60
 you do the talking;60
 you down to clown?;60
 you do you;60
+you feel me?;60
+you feel me;0
 you finished?;60
 you finished;0
 you game;60
