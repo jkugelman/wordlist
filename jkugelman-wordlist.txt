@@ -35137,7 +35137,11 @@ feed the kitty;50
 feed to;40
 feed upon;50
 feeinto;0
+feel a fool;50
 feel ambivalent;50
+feel a need;50
+feel ashamed;50
+feel at liberty;50
 Feeld;40;Dating app
 feel for;50
 feel free to say no;60
@@ -35147,7 +35151,11 @@ feel helpless;50
 feel homesick;50
 feelin';40;"Feelin' Groovy"
 Feelin';0
+feeling a fool;50
 feeling ambivalent;50
+feeling a need;50
+feeling ashamed;50
+feeling at liberty;50
 feeling cute, might delete later;60
 feeling down;50
 feeling for;50
@@ -35188,7 +35196,11 @@ feel off;50
 feel one's pain;60
 feel right at home;60
 feel sad;40
+feels a fool;50
 feels ambivalent;50
+feels a need;50
+feels ashamed;50
+feels at liberty;50
 feel seen;60
 feels for;50
 feels funny;50
@@ -35295,7 +35307,11 @@ felonries;40
 felonry;40
 felos de se;20
 Felson;40;Fast Eddie Felson, "The Hustler" pool shark
+felt a fool;50
 felt ambivalent;50
+felt a need;50
+felt ashamed;50
+felt at liberty;50
 felt cute might delete later;60
 felt for;50
 felt funny;50
