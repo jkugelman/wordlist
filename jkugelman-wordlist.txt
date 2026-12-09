@@ -15267,10 +15267,15 @@ bumming a smoke;50
 bumped heads;50
 bumped into;50
 bumped uglies;60
+bumper boat;60
+bumper boats;60
 bumper car;50
 bumper cars;50
 bumper crop;50
 bumper crops;50
+bumper pool;60
+bumper pool table;60
+bumper pool tables;60
 bump heads;50
 bumping heads;50
 bumping into;50
@@ -15508,6 +15513,7 @@ business owner;50
 business owners;50
 business partner;50
 business partners;50
+businesspersons;50
 business plan;60
 business plans;60
 business school;50
@@ -16423,6 +16429,8 @@ Campbell;50;Naomi Campbell, model / Bruce Campbell, actor / the soup brand
 Campbell's;50;Soup brand
 Camp David;60
 Campeche;40;Mexican state on the Gulf
+camper shell;50
+camper shells;50
 campfire;50
 campfire ashes;60
 campground;50
@@ -21687,15 +21695,19 @@ commination;40;Denunciation
 comminatory;40;Threatening, punitive, vengeful
 commitedoneselfto;0
 commit oneself to;40
+commit perjury;50
 commits oneself to;40
+commits perjury;50
 commits to;40
 commits to memory;50
 commits to the bit;60
 committed oneself to;40
+committed perjury;50
 committed to;40
 committed to the bit;60
 committee chairs;50
 committing oneself to;40
+committing perjury;50
 committing to;40
 committing to the bit;60
 commit to;40
@@ -21787,6 +21799,7 @@ compensating for;40
 compère;20
 compered;20
 comperes;20
+compersion;40
 complete breakfast;50
 complete bullshit;10
 completed passes;50
@@ -34105,6 +34118,7 @@ Fabergé egg;50
 Faberge egg;0
 Fabergé eggs;50
 Faberge eggs;0
+Fabergé perfume;50
 Fab Five;50
 Fabi;30;F1 driver Teo Fabi
 Fabian;40;Fabian Society, gradualist socialists, or the teen idol
@@ -36159,6 +36173,8 @@ fishing for compliments;60
 fishing industry;50
 fishing license;60
 fishing licenses;60
+fishing permit;60
+fishing permits;60
 fishing rod;50
 fishing rods;50
 Fishmans;40;Japanese dub-rock band
@@ -46511,7 +46527,8 @@ he's just saying what we've all been thinking;60
 he's next;40
 he's not buying it;60
 he's not here right now;60
-Hesperides;50;Nymphs of the golden apples
+hesperian;40
+Hesperides;40;Nymphs of the golden apples
 Hesperus;40;Evening star, or Longfellow's wrecked schooner
 Hess;40
 he's safe;50;Ump's call at the plate
@@ -50905,6 +50922,9 @@ Indiegogo;40;Crowdfunding site
 indie movie;60
 indie movies;60
 IndieWire;50;Film industry news site
+indigenous people;50
+indigenous peoples;50
+indigenous person;50
 Indigiqueer;40;Indigenous and queer identity term
 indigo dye;50
 indigo dyes;50
@@ -51442,6 +51462,7 @@ insult;50
 insult comic;60
 insurance broker;50
 insurances;40
+insured person;20
 INT;40;Interceptions
 int.;40;Interest / interior / integer
 intaglio;50
@@ -60054,6 +60075,9 @@ like it matters;60
 like it or not;60
 likely story;50
 like magic;60
+like-minded people;50
+like-minded person;50
+like-minded persons;50
 likened to;40
 likening to;40
 likens to;40
@@ -75974,6 +75998,7 @@ palters;40
 Paltrow;50;Gwyneth Paltrow, actor and Goop founder
 Paltz;40;New Paltz, New York college town
 Pam;50
+PAM;40
 pamby;40;Namby pamby
 Pamela;50;Common first name
 Pamelas;30
@@ -81220,6 +81245,8 @@ private lines;50
 privately owned;50
 private message;50
 private messages;50
+private people;50
+private person;50
 private plane;50
 private planes;50
 private sector;50
@@ -99133,6 +99160,7 @@ stupa;30;Buddhist monument
 stupas;30
 stupe;30;Hot wet medicated cloth
 stupes;30
+stupid person;20
 Sturges;40;Playwright Preston Sturges, or director John Sturges of "The Magnificent Seven" and "The Great Escape"
 Sturgill;40;Sturgill Simpson, country singer
 Sturluson;40;Snorri Sturluson, Icelandic saga writer
@@ -99190,7 +99218,7 @@ sua;20
 suable;40
 Suárez;40;Luis Suarez, Uruguayan striker, among others
 Suarez;0
-suasion;40
+suasion;30
 suasions;30
 suavity;40
 sub;50
