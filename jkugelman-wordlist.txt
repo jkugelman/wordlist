@@ -38229,9 +38229,11 @@ frug;20;'60s dance
 frugivore;50
 frugivores;50
 frugivorous;50
+fruitarian;60
 fruitarian diet;60
 fruitarian diets;60
 fruitarianism;60
+fruitarians;60
 fruit dip;50
 fruiter;50
 fruit hat;60
