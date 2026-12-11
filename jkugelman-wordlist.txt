@@ -48495,6 +48495,7 @@ how is that possible?;60
 how is that possible;0
 how is this my fault?;60
 how is this my fault;0
+how it's gonna be;50
 howitzer;50
 howitzers;50
 howl at;40
@@ -52652,10 +52653,12 @@ IT band;50
 IT bands;50
 it beats me;60
 it beats the alternative;60
+It Bites;40;English rock band
 It Came from Hollywood;50;1982 comedy film
 it can't be;60
 it can't be that bad;60
 it can't be that hard;60
+it can't wait;50
 it can wait;60
 itched for;40
 itches for;40
@@ -52714,6 +52717,7 @@ itihat;0
 I, Tina;30
 I Tina;0
 itinerated;40
+it in for;20
 it insists upon itself;60
 it is;40
 it is certain;20
@@ -52721,6 +52725,7 @@ It is certain;0
 it is done;60
 it is high time;60
 it is not;50
+it isn't a;20
 it isn't a toy;60
 it isn't over;60
 it isn't right;60
@@ -52752,6 +52757,7 @@ it'll pay for itself;60
 it'll pay for itself in no time;60
 it'll turn up;60
 it'll work out in the end;60
+it loses;20
 it makes no sense;60
 it makes you think;60
 it matters not;50
@@ -52769,6 +52775,7 @@ I Tonya;0
 I, Too;40;Langston Hughes poem
 I Too;0
 I totally agree;50
+it over;20
 it paid for itself;60
 it pays for itself;60
 IT pro;30
@@ -53024,6 +53031,7 @@ it's starting;50
 it's stretching it;60
 it's taking forever;60
 it's taking me forever;50
+it stand;20
 it's that simple;60
 it's the best of both worlds;60
 it's the eternal question;60
@@ -53058,6 +53066,7 @@ it takes real guts;60
 it takes serious guts;60
 IT team;40
 IT teams;40
+it there;20
 ittt;0
 iTunes Store;50
 Iturbi;30;Pianist Jose Iturbi
@@ -53081,6 +53090,7 @@ it wasn't me;60
 it wasn't meant to be;60
 it wasn't not my finest hour;60
 it was okay;60
+it was you;50
 It Welcome to Derry;60;"IT: Welcome to Derry"
 it will cost you nothing;60
 it won't cost you a dime;60
@@ -59540,6 +59550,7 @@ let's free;0
 let's get cracking;60
 let's get down to brass tacks;60
 let's get into it;60
+Let's Get It On;60;Marvin Gaye song / album
 Let's Get It Started;60
 let's get on it;60
 let's get on with it;60
@@ -61433,6 +61444,7 @@ lose a step;50
 lose at;40
 lose face;50
 lose it;60
+lose its;20
 lose-lose;60
 lose momentum;60
 lose my number;60
@@ -82278,6 +82290,7 @@ puts the finisher on;60
 puts the pedal to the metal;60
 puts the pieces together;60
 puts to;40
+puts to it;20
 puts under;50
 puts up one's dukes;50
 puttee;30;Legwrap
@@ -82336,8 +82349,10 @@ putting the finisher on;60
 putting the pedal to the metal;60
 putting the pieces together;60
 putting to;40
+putting to it;20
 putting up one's dukes;50
 put to;40
+put to it;20
 putt-putt;60
 putt-putted;60
 putt-putting;60
@@ -97352,6 +97367,7 @@ standing up in court;60
 standing up to;40
 stand-ins;50
 Standish;30;Pilgrim Miles Standish
+stand it;20
 stand next to;40
 stand on;40
 stand one's ground;50
@@ -98192,6 +98208,7 @@ sticking on;40
 sticking one's neck out;60
 sticking one's nose in;60
 sticking to;40
+sticking to it;50
 sticking to one's guns;50
 sticking to one's knitting;50
 sticking to the script;60
@@ -98219,11 +98236,13 @@ sticks on;40
 sticks one's neck out;60
 sticks one's nose in;60
 sticks to;40
+sticks to it;50
 sticks to one's guns;50
 sticks to one's knitting;50
 sticks to the script;60
 sticks with;40
 stick to;40
+stick to it;50
 stick-to-itiveness;60
 stick to one's guns;50
 stick to one's knitting;50
@@ -99093,6 +99112,7 @@ stuck on;50
 stuck one's neck out;60
 stuck one's nose in;60
 stuck to;40
+stuck to it;50
 stuck to one's guns;50
 stuck to one's knitting;50
 stuck to the script;60
