@@ -40520,6 +40520,7 @@ Giambi;40;Jason Giambi, AL MVP first baseman
 Giambologna;40;Flemish-Italian Mannerist sculptor
 Gian;40;Italian given name: Gian Lorenzo Bernini / Gian Carlo Menotti
 Giancarlo;40;Italian first name, as in Esposito or Stanton
+gianduja;40;Piedmontese preparation of chocolate containing about 50 percent hazelnut and almond paste
 Gianni;40;Gianni Versace, fashion designer
 Giannis;40;Giannis Antetokounmpo of the NBA, the "Greek Freak"
 Giannis Antetokounmpo;50;NBA player, the "Greek Freak"
@@ -53850,6 +53851,7 @@ JD degrees;40
 J Dilla;40;Hip hop producer, NYT debut
 JDs;20
 Jean;50;Common given name, as in Billie Jean King
+Jean Dujardin;40;French actor (born 1972)
 Jeane;40;Jeane Dixon, psychic / Norma Jeane, Marilyn Monroe's birth name
 Jeanette;40;Jeanette MacDonald, singer and actress
 Jean Grae;40;Rapper
@@ -69893,6 +69895,7 @@ N'Diaye;40;Marie NDiaye, French novelist
 N'Djamena;40;N'Djamena, capital of Chad
 N'Dour;40;Youssou N'Dour, Senegalese singer
 NDP;20
+'nduja;40;Italian spicy, spreadable pork sausage
 NE;40
 NEA;40
 Neal;40
