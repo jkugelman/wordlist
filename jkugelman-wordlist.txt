@@ -63023,12 +63023,14 @@ mail to;40
 maimer;30
 maimers;30
 Maimonides;50;Moses Maimonides, medieval Jewish philosopher
+main;50
 main cabin;50
 main character energy;60
 main character syndrome;60
 main course;50
 main courses;50
 Maine;50;New England state
+mained;40;Played as a main character
 Maine lobster;60
 Maine lobsters;60
 Mainer;50
@@ -63038,6 +63040,7 @@ main event;60
 main events;60
 main gate;50
 main gates;50
+maining;40;Playing as a main character
 main ingredient;60
 main ingredients;60
 mainland China;50
@@ -63046,6 +63049,7 @@ main menu;60
 main menus;60
 main point;50
 main points;50
+mains;50
 main sequence;60;Astrononomy classification
 main-sequence star;60
 main-sequence stars;60
