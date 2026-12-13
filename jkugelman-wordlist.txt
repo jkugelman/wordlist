@@ -30970,6 +30970,8 @@ egg hunt;60
 egg hunts;60
 Eggleston;40;William Eggleston, color photography pioneer
 Eggman;60
+Egg McMuffin;60
+Egg McMuffins;60
 eggnog;50
 eggnog latte;60
 eggnog lattes;60
@@ -31994,6 +31996,7 @@ enemy camp;60
 enemy camps;60
 enemy fire;50
 enemy's;20
+enemy within;50
 ener.;20;Will Shortz won't accept it
 Energizer;50;Battery brand with a bunny mascot
 Energizers;40;Long-lasting batteries
@@ -37431,6 +37434,8 @@ fortieth;40
 Fortinbras;40;Minor "Hamlet" character with the final lines
 Fort Knox;50
 Fort McHenry;50
+Fort McMurray, Alberta;50
+Fort McMurray Alberta;0
 Fortnite;50;Battle royale video game
 Fort Ord;30;Closed US Army post
 Fortran;50;Early programming language
@@ -62614,6 +62619,7 @@ MacLeod;40;Gavin MacLeod, "The Love Boat" captain / Connor MacLeod of "Highlande
 macles;20;Twin crystals
 MacMahon;40;Patrice de MacMahon, French president
 Macmillan;50;Harold Macmillan, British PM / publishing house
+MacMurray;40
 MacNamara;40;Irish clan name
 Macnee;40;Patrick Macnee from "The Avengers" TV series
 MacNeice;40;Louis MacNeice, Irish poet
@@ -65169,9 +65175,10 @@ McMillan;40;Terry McMillan, "Waiting to Exhale" author
 MCML;20
 MCMLI;20
 MCMLIII;20
-McMuffin;50;McDonald's breakfast sandwich
-McMuffins;40;McDonald's breakfast sandwiches
+McMuffin;60;McDonald's breakfast sandwich
+McMuffins;60;McDonald's breakfast sandwiches
 McMurdo;40;Antarctic research station
+McMurdo Station;60
 McMurphy;50;Randle McMurphy, "One Flew Over the Cuckoo's Nest" rebel
 McMurray;40;Fort McMurray, Alberta oil sands city
 McMurtry;40;Larry McMurtry, "Lonesome Dove" author
@@ -103514,6 +103521,7 @@ the end of the line;60
 The End of the World as We Know It;60
 the ends justify the means;60
 the ends of the earth;60
+the enemy within;60
 The Entertainer;60
 the EPA;20
 the Eras Tour;60
@@ -114665,7 +114673,11 @@ With Every Beat of My Heart;50;1989 single by Taylor Dayne
 with every fiber of one's being;60
 with every fibre of one's being;50
 withies;30;Plural withy
+within a;20
+within an ace of;40
 within driving distance;50
+within grasp;50
+within range of;40
 within walking distance;50
 with legs;30;Having staying power
 Withnail;40;"Withnail and I" title character
