@@ -8138,6 +8138,7 @@ AWOL;50
 Awol Erizku;40
 Awolnation;40;"Sail" rock band
 AWOLs;40
+a woman without a man is like a fish without a bicycle;60
 a word;50
 a word?;50
 A Word A Day;50
