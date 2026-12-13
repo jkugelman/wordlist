@@ -22536,6 +22536,8 @@ corporate entities;50
 corporate entity;50
 corporate image;50
 corporate images;50
+corporate insider;60
+corporate insiders;60
 corporate lawyer;50
 Corporate Memphis;60;Flat geometric art style
 corpse;50
@@ -51038,6 +51040,8 @@ indusia;30;Parts of a fern
 indusium;30;Part of a fern
 industry expert;60
 industry experts;60
+industry insider;60
+industry insiders;60
 indwell;20
 indwelled;20
 indwelling;20
@@ -53165,6 +53169,7 @@ I've had it;60
 I've had it up to here;60
 I've had it with you;60
 I've heard it both ways;60
+I've made a huge mistake;60
 I've never tried it;60
 I've no idea;60
 I've only just begun;60
@@ -69135,6 +69140,7 @@ my lips are sealed;60
 My Little Pony;60
 mylk;40;Vegan substitute for milk
 my mind;20
+My Mistake (Was to Love You);50;1974 single by Diana Ross & Marvin Gaye
 myna;40
 mynah;40;More common than myna, according to ngram
 mynah bird;40
@@ -95858,6 +95864,7 @@ Sorrentino;40;Paolo Sorrentino, "The Great Beauty" director
 Sorrento;40;Italian resort town on the Bay of Naples
 sorrower;30
 sorrowers;30
+sorry false alarm;60
 sorry for;40
 sorry for the spam;60
 sorry, I don't buy it;60
@@ -116274,6 +116281,7 @@ You Are;40;1983 Lionel Richie song
 you are assessed for street repairs;50;Community Chest card in Monopoly
 you are excused;60
 you are here;60
+you are mistaken;50
 you are not;50
 you aren't gonna need it;60
 you are what you eat;60
@@ -116509,6 +116517,7 @@ you're kidding right;60
 you're killing it;60
 you're killing me;60
 you're killing me, Smalls;60
+you're making a big mistake;60
 you remembered;60
 you're mmmmmm good;20
 you're next;60
