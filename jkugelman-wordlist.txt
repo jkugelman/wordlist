@@ -106759,6 +106759,8 @@ tourist season;50
 tourist seasons;50
 tourist spot;60
 tourist spots;60
+tournament bracket;60
+tournament brackets;60
 tournedos;40;French steak dish tournedos Rossini
 Tourneur;40;Jacques Tourneur, "Cat People" director
 Touro;30;Touro Synagogue, oldest in the US
