@@ -31140,6 +31140,7 @@ Eisenach;20;German town
 Eisenberg;50;Jesse Eisenberg, actor
 Eisenhower;60
 Eisenhower era;50
+Eisenkot;40;Gadi Eisenkot, Israeli PM (2026-)
 Eisenstaedt;50;Alfred Eisenstaedt, photographer of the V-J Day kiss
 Eisenstein;50;Sergei Eisenstein, "Battleship Potemkin" director
 Eisensteinian;40;Like Sergei Eisenstein's montage
@@ -38681,6 +38682,8 @@ gadding;30;Gallivanting (about)
 Gaddis;40;William Gaddis, "The Recognitions" novelist
 gadflies;50
 gadfly;50
+Gadi;40;Gadi Eisenkot, Israeli PM (2026-)
+Gadi Eisenkot;50;Israeli PM (2026-)
 Gadot;50;Gal Gadot, Wonder Woman actress
 gadroon;20;Decorative edging
 gadrooned;20
