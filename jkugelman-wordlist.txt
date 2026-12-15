@@ -86834,6 +86834,8 @@ robotics kits;60
 Robotnik;50;Sonic the Hedgehog's nemesis
 Roboto;50;"Mr. Roboto," or Google's font
 robotry;30
+robot umpire;60
+robot umpires;60
 robotweet;50
 robotweets;50
 rob Peter to pay Paul;60
@@ -109056,7 +109058,10 @@ Umoja;40;First of the seven principles of Kwanzaa (unity)
 ump;50
 umpirage;40
 umpire;50
+umpire chair;50
+umpire chairs;50
 umpires;50
+umpire's call;50;Cricket rule when ball-tracking technology is inconclusive
 umpteen;60
 umpteenth;60
 ums;40
