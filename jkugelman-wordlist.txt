@@ -13191,12 +13191,22 @@ Bondye;40;Supreme god of Haitian Vodou
 bone-breaking;50
 bone density;50
 boned up;50
+bone folder;60;Origami tool
+bone folders;60;Origami tools
 bone-grubber;50
 bone-grubbers;50
 bonehead;60
 boneheaded;60
+boneheaded dinosaur;20
+boneheaded play;50
+boneheaded plays;50
 boneheads;60
 boneless chicken;50
+boneless chicken breast;50
+boneless chicken strip;50
+boneless chicken strips;50
+boneless chicken wing;50
+boneless chicken wings;50
 boneless pork chop;50
 boneless pork chops;50
 boneless spare ribs;60
