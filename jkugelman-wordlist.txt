@@ -102958,6 +102958,7 @@ thanks a lot;60
 thanks a million;60
 thanks a ton;60
 thanks for asking;60
+thanks for coming to my TED Talk;60
 Thanksgiving;50;Turkey day
 Thanksgiving cacti;60;Popular tropical houseplants
 Thanksgiving cactus;60;Popular tropical houseplant
@@ -102984,6 +102985,7 @@ thanks, it means a lot to me;60
 thanks one's lucky stars;50
 thanks to;40
 Thank U;40
+thank you for coming to my TED Talk;60
 thank your lucky stars;60
 thank you very much;60
 Thanom;20;Thai P.M.
