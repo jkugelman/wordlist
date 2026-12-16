@@ -3,6 +3,7 @@
 0 AD;50
 0 BC;50
 0th;50
+1.0;50
 100%;50
 10,000 Maniacs;50;American alternative rock band
 100 Grand;60;Brand of chocolate bar
@@ -146,6 +147,7 @@
 1-woods;30;Nobody says this
 1-year-old;40
 1-year-olds;40
+2.0;50
 200 Cigarettes;40;1999 film by Risa Bramon Garcia
 20/20;50
 20/20 eyesight;60
@@ -4639,6 +4641,7 @@ and that's not all;60
 and that's saying a lot;60
 and that's that;60
 and that's what its all about;60
+and that was that;50
 and the award goes to;60
 and the like;60
 And Then There Were None;60;1939 mystery novel by Agatha Christie
@@ -7926,6 +7929,8 @@ auto industry;60
 Autolite;40;Auto parts brand
 Autolycus;40;Thieving trickster of Greek myth
 automata;50
+automatic F;60
+automatic F's;60
 automatic handgun;50
 automatic handguns;50
 automatic pistol;50
@@ -25968,6 +25973,10 @@ delicate topics;50
 deli counter;50
 deli counters;50
 delicto;40;In flagrante delicto
+delighted in;50
+delight in;50
+delighting in;50
+delights in;50
 Delilah;50;Samson's betrayer
 DeLillo;50;Don DeLillo, "White Noise" novelist
 deliria;40
@@ -27472,6 +27481,7 @@ distich;30;Couplet
 distichs;30
 distraint;30;Property seizure
 distrait;30;Distracted
+District 9;60;2009 film by Neill Blomkamp
 district manager;50
 Distrito;40;Distrito Federal, Mexico City's old designation
 distro;40
@@ -33088,6 +33098,8 @@ etatism;20;Statism
 etatist;20;Statist
 etavilas;0
 etc.;50
+etc., etc.;50
+etc etc;0
 etceteras;40;Odds and ends
 Etch A;20;Etch A Sketch
 etchant;30;Corrosive acid used in etching
@@ -39354,6 +39366,7 @@ gave one a new lease on life;60
 gave one's best;60
 gave the ax;60
 gave the axe;60
+gave the axe to;60
 gave the brush-off;60
 gave the green light;60
 gave the lie to;40
@@ -40847,6 +40860,7 @@ given a statement;50
 given a wide berth;60
 Givenchy;50;French fashion house
 given the axe;60
+given the axe to;60
 given the brush-off;60
 given the green light;60
 given to;40
@@ -40879,6 +40893,7 @@ gives one a new lease on life;60
 gives one's best;60
 gives the ax;60
 gives the axe;60
+gives the axe to;60
 gives the brush-off;60
 gives the green light;60
 gives the lie to;40
@@ -40890,6 +40905,7 @@ gives way to;40
 gives zero fucks;10
 give the ax;60
 give the axe;60
+give the axe to;60
 give the brush-off;60
 give the green light;60
 give the lie to;40
@@ -40926,6 +40942,7 @@ giving one a new lease on life;60
 giving one's best;60
 giving the ax;60
 giving the axe;60
+giving the axe to;60
 giving the brush-off;60
 giving the green light;60
 giving the lie to;40
@@ -49724,6 +49741,7 @@ I don't know if I can do that;60
 I don't know if I'm ready;60
 I don't know if I'm ready for that;60
 I don't know, I just work here;60
+I don't know you;50
 I don't like to brag;60
 I don't like to brag but;60
 I don't like your tone;60
@@ -54357,6 +54375,8 @@ Joe Schmoes;60
 Joe Schmos;60
 Joe Sixpack;60
 Joe Walsh;50;Eagles guitarist
+joey;50
+Joey;50
 Joey Chestnut;60
 Joe Young;20;Unnotable NBA player
 Joey Pants;50;Actor Joe Pantoliano
@@ -71593,6 +71613,7 @@ norther;30
 northern giant hornet;50
 northern giant hornets;50
 Northernlion;40;Canadian gaming YouTuber
+North Indian;50
 North Korean;50
 north Korean monetary unit;0
 North Koreans;50
@@ -73219,6 +73240,7 @@ oh mama;60
 oh man;60
 oh me;30
 Ohm's law;50
+oh my darlin';50
 oh my gawd;60
 oh my God;60
 oh my goodness;60
@@ -74975,6 +74997,7 @@ ortho-;40
 orthoclase;30;Type of rock
 orthoepist;30;Pronunciation expert
 orthoepy;40;Study of pronunciation
+orthopteran;20
 orthoptics;40
 Ortiz;40;David Ortiz, Red Sox slugger "Big Papi"
 ortolan;20;Bird
@@ -86179,6 +86202,8 @@ Rick;50;Various: Rick Astley, Pickle Rick
 Rick Dees;50
 ricked;30
 Rickenbacker;50;Guitar brand / Eddie Rickenbacker, WWI flying ace
+rickettsia;20;Genus of bacteria
+rickettsiae;20;Genus of bacteria
 Ricki;40;Ricki Lake, talk show host
 ricking;30
 Rick James;60
@@ -87542,6 +87567,7 @@ Roswell;50;New Mexico UFO town
 Roswell, NM;30
 rosy boa;30;Desert snake
 rot;50
+ROT13;60
 rota;30;Membership list / Vatican tribunal
 Rotarian;50;Rotary Club member
 Rotarians;40;Rotary Club members
@@ -91486,6 +91512,7 @@ set design;60
 setenta;40
 set eyes on;50
 set fire to;40
+set formulae;50
 set four;40
 Seth;50;Common first name, or Adam and Eve's third son
 Sethe;40;"Beloved" protagonist
@@ -96106,6 +96133,7 @@ Southern strategy;60
 Southey;40;Robert Southey, English poet laureate
 Southfield;40;Detroit suburb
 Southie;50;Neighborhood in Boston, Massachusetts
+South Indian;50
 South Korean;50
 south Korean monetary unit;0
 South Koreans;50
@@ -103203,6 +103231,7 @@ that thought;0
 that tracks;60
 that was a good one;50
 that was my next question;60
+that wasn't smart;60
 that won't do;60
 that works;60
 thawer;30
@@ -103340,6 +103369,7 @@ the big game;60
 the Big Lie;50;From Hitler
 the Big Mo;50;Big Momentum
 The Big Sleep;60
+the big tent;50
 the big three-O;60
 the big top;40
 the Big Unit;60;Nickname for 6'10" tall pitcher Randy Johnson
@@ -104642,6 +104672,8 @@ think before you speak;60
 think better of it;60
 think he bought it;60
 think he's buying it;60
+think I'm kidding?;60
+think I'm kidding;0
 thinking ahead;50
 thinking better of it;60
 thinking of;40
@@ -108398,6 +108430,7 @@ TV ad;40
 TV ads;40
 TV anchor;40
 TV anchors;40
+TV antennae;50
 TV app;30
 TV dinner;60
 TV dinners;60
@@ -112441,6 +112474,8 @@ weather map;50
 weather maps;50
 weathers the storm;60
 weather the storm;60
+weather van;50
+weather vans;50
 Weatherwax;50;Granny Weatherwax, Discworld witch
 weave in;40
 weave into;40
@@ -114424,6 +114459,8 @@ Winesaps;40;Apples of a tart red variety
 Winesburg;50;"Winesburg, Ohio," Sherwood Anderson story cycle
 wineskin;50
 wineskins;50
+wine slushies;50
+wine slushy;50
 wine stand;50
 wine stands;50
 wine taster;60
