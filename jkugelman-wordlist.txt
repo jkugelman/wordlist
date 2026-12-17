@@ -6888,6 +6888,7 @@ as I see;20
 as I see it;60
 as I see it, yes;50
 as I suspected;60
+as it has been said;50
 as it says;50
 as it seems;40
 as it turns out;60
@@ -52919,6 +52920,7 @@ it's been fun;60
 it's been one of those days;60
 it's been years;50
 it's beneath me;60
+it's best left unsaid;50
 it's bizarre;50
 it's catching on;50
 it's classified;60
@@ -60588,6 +60590,7 @@ listens to one's heart;50
 listen to;40
 listen to me;60
 listen to one's heart;50
+Listen to What the Man Said;50;1975 single by Wings
 listen you;60
 Lister;40;Joseph Lister, antiseptic pioneer / Anne Lister, diarist
 Listerine;50;Mouthwash brand
