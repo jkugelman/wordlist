@@ -64997,6 +64997,7 @@ MBA students;40
 MBE;20
 Mbeki;40;Mandela's successor Thabo Mbeki
 Mbembe;40;Achille Mbembe, Cameroonian philosopher
+M. Bison;40;Street Fighter character
 MBMBaM;20;"My Brother, My Brother and Me" podcast
 Mbps;40;Megabits per second
 MBTA;30;Massachusetts Bay Transportation Authority
