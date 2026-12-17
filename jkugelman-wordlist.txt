@@ -3487,6 +3487,8 @@ all that and a bag of chips;60
 all that glisters is not gold;60
 all that glitters is not gold;60
 all the bells and whistles;60
+all the fixings;60
+all the fixins;60
 all the rage;60
 all there;60
 all the trimmings;60
@@ -36372,17 +36374,45 @@ five-wood;50
 five-woods;50
 Five W's;50
 fix;50
-fixated on;40
-fixate on;40
-fixates on;40
-fixating on;40
+fix a drink;60
+fixated on;50
+fixated upon;50
+fixate on;50
+fixates on;50
+fixates upon;50
+fixate upon;50
+fixating on;50
+fixating upon;50
+fix breakfast;50
 fixe;40
+fixed a drink;60
+fixed allowance;60
+fixed allowances;60
+fixed annuities;50
+fixed annuity;50
+fixed breakfast;50
+fixed idea;50
+fixed ideas;50
+fixed it in post;60
+fixed mindset;60
+fixed mindsets;60
+fixed oneself a drink;60
+fixed that for you;60
+fixes a drink;60
+fixes breakfast;50
+fixes it in post;60
 fixes on;50
+fixes oneself a drink;60
 fixes up;50
+fixing a drink;60
+fixing breakfast;50
+fixing it in post;60
+fixing oneself a drink;60
 Fixit;40;Fix-It Felix, "Wreck-It Ralph" character
 fix it in post;60
 Fixits;40;Handy sorts, as in Mr. Fixits
 Fixodent;40;Denture adhesive brand
+fix oneself a drink;60
 Fixx;40;Jim Fixx, running guru / The Fixx, "One Thing Leads to Another" band
 Fiyero;40;"Wicked" love interest
 Fjallraven;40;Fjällräven, Swedish outdoor gear brand
