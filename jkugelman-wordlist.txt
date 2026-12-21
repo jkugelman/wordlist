@@ -38088,6 +38088,8 @@ friction blisters;50
 Frida;50;Frida Kahlo, Mexican painter
 Friday;50;End of the workweek
 Fridays;50;TGIF days
+fridge cigarette;60;Diet Coke
+fridge cigarettes;60;Diet Cokes
 Fridman;40;Podcaster Lex Fridman
 Fridtjof;40;Fridtjof Nansen, polar explorer
 Frieda;40
