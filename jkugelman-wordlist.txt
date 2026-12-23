@@ -23551,6 +23551,10 @@ Criterion Closet;60
 Criterion Collection;60
 critic;50
 criticalness;40
+critical thinker;60
+critical thinkers;60
+critical thinking;60
+critical thinking skills;60
 critics;50
 critics list;60
 critics lists;60
