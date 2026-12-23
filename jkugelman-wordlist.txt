@@ -9034,6 +9034,8 @@ ballpark figure;60
 ballpark figures;60
 ballpark frank;60
 ballpark franks;60
+ballpark hot dog;60
+ballpark hot dogs;60
 ballroom dance;60
 ballroom dancer;60
 ballroom dancers;60
@@ -19310,6 +19312,8 @@ Chicago P.D.;30
 Chicago PD;0
 Chicago Root Beer;50
 Chicago Seven;60;Defendants in a 1969–70 trial
+Chicago-style hot dog;60
+Chicago-style hot dogs;60
 Chicana;50;Mexican American woman
 Chicanas;40;Mexican American women
 chicane;40;S-bend on a racecourse, trickery
@@ -19645,6 +19649,7 @@ chocolate hearts;60
 chocolate malted;20
 chocolate rabbit;60
 chocolate rabbits;60
+Chocolate Starfish and the Hot Dog Flavored Water;60
 Choco Taco;60
 Choco Tacos;60
 Choctaw;40;Southeastern Native American nation
@@ -21009,7 +21014,8 @@ cocktail garnish;60
 cocktail garnishes;60
 cocktail glass;60
 cocktail glasses;60
-cocktail hot dogs;50
+cocktail hot dog;60
+cocktail hot dogs;60
 cocktail hour;60
 cocktail hours;60
 cocktail lounge;60
@@ -21978,6 +21984,8 @@ cone of shame;60
 Conestoga;50;Conestoga wagon, pioneer hauler
 Conestoga wagon;50
 Conestoga wagons;50
+Coney Island hot dog;60
+Coney Island hot dogs;60
 coneys;40;Chili dogs
 conf.;30
 conferee;30
@@ -22699,6 +22707,8 @@ costate;20;Possessing ribs
 cost centre;20
 cost centres;20
 Costco;50;Warehouse club
+Costco hot dog;60
+Costco hot dogs;60
 Costco membership;60
 Costco memberships;60
 Costcos;40;Warehouse club stores
@@ -48247,8 +48257,18 @@ hot desked;0
 hot desking;60
 hot desks;60
 hot dog;50
+hot dog bun;60
+hot dog buns;60
+hot dog eating contest;60
+hot dog eating contests;60
+hotdogged it;60
+hotdogging it;60
+hotdog it;60
+hot dog roll;50
+hot dog rolls;50
 hot dogs;50
 hot dogs, get your hot dogs;60;Ballpark vendor's cry
+hotdogs it;60
 hotel bar;60
 hotel bars;60
 hotel bill;50
@@ -52305,6 +52325,8 @@ Isadora;40;Dancer Isadora Duncan
 Isadora's;0
 Isadore;40;Rare name variant, Four Seasons founder Isadore Sharp
 is ahead;20
+is a hot dog a sandwich?;60
+is a hot dog a sandwich;0
 Isaiah;40;Book of the Bible, or a given name
 I said good day, sir;60
 I said stop;60
@@ -69820,6 +69842,7 @@ Nathan for You;60
 Nathan Hale;50
 Nathaniel;50;Common first name, as in Nathaniel Hawthorne
 Nathan's;40;Famous hot dog brand
+Nathan's Famous Hot Dogs;60
 Natick;40
 national airline;50
 national anthems;50
