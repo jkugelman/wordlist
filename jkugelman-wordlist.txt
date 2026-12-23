@@ -21882,6 +21882,7 @@ computer keys;50
 computer model;60
 computer models;60
 computer network;50
+computerprograming;0
 computer screens;50
 computer skills;60
 computer viruses;50
@@ -61216,6 +61217,7 @@ logging onto;40
 Loggins;40;Kenny Loggins, "Footloose" singer
 logical fallacies;60
 logical fallacy;60
+logicprograming;0
 logier;20;More lethargic
 logiest;20;Most lethargic
 login required;50
@@ -72826,7 +72828,9 @@ object of envy;50
 object of interest;60
 object of ridicule;60
 object-oriented;60
+objectorientedprograminglanguage;0
 object-oriented programming;60
+object-oriented programming language;50
 objects to;40
 object to;40
 objet;40
