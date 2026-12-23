@@ -28402,6 +28402,7 @@ don't get up;60
 don't give a fuck;10
 don't-give-a-fuck attitude;10
 don't-give-a-fuck attitudes;10
+don't give me that;60
 don't give up;60
 don't harp on it;40
 don't hate;50
@@ -29435,6 +29436,7 @@ drop acid;60
 drop a comment;60
 drop a comment down below;60
 drop a hint;50
+drop and give me twenty;60
 drop a truth bomb;60
 drop A tuning;40
 drop B;20
