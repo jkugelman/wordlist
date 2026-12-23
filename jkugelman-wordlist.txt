@@ -26769,6 +26769,7 @@ did a duet;20
 did a flip;50
 did a happy dance;60
 did a jig;50
+did a little digging;60
 did all the talking;50
 did a set;50
 did a shot;50
@@ -27751,6 +27752,7 @@ do a duet;20
 do a flip;50
 do a happy dance;60
 do a jig;50
+do a little digging;60
 do-all;20
 do-alls;20
 do all the talking;50
@@ -27848,6 +27850,7 @@ does a duet;20
 does a flip;50
 does a happy dance;60
 does a jig;50
+does a little digging;60
 does all the talking;50
 does a set;50
 does a shot;50
@@ -28097,6 +28100,7 @@ doing a duet;20
 doing a happy dance;60
 doing a jig;50
 doing a job on;60
+doing a little digging;60
 doing all the talking;50
 doing a set;50
 doing a shot;50
