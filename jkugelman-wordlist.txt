@@ -40029,6 +40029,7 @@ get a read on;60
 get around to;40
 get a run;30;Green paint
 get a say;50
+get a second wind;60
 get a silly answer;60
 get a stupid answer;60
 get at;40
@@ -40191,6 +40192,7 @@ gets a read on;60
 gets around to;40
 gets a run;30
 gets a say;50
+gets a second wind;60
 gets at;40
 gets a taste;50
 gets a taste for;50
@@ -40371,6 +40373,7 @@ getting a read on;60
 getting around to;40
 getting a run;30
 getting a say;50
+getting a second wind;60
 getting at;40
 getting a taste;50
 getting a taste for;50
@@ -42468,6 +42471,7 @@ got around to;40
 got a run;30
 got a say;50
 got a second;60
+got a second wind;60
 got a staring problem;60
 got at;40
 got a taste;50
@@ -55716,6 +55720,7 @@ keeping in line;50
 keeping in order;50
 keeping in the loop;60
 keeping it in-house;60
+keeping it on the down low;60
 keeping it PG;60
 keeping it under one's hat;50
 keeping kosher;50
@@ -55744,6 +55749,7 @@ keeping one's shirt on;50
 keeping one's side of the bargain;50
 keeping one's word;50
 keeping on ice;60
+keeping on the down low;60
 keeping order;50
 keeping pace;50
 keeping pace with;50
@@ -55758,6 +55764,7 @@ keep in the loop;60
 keep it a secret;50
 keep it in-house;60
 keep it light;60;"Woah, positive vibes only here!"
+keep it on the down low;60
 keep it PG;60
 keep it secret;50
 keep it short;60
@@ -55790,6 +55797,7 @@ keep one's shirt on;50
 keep one's side of the bargain;50
 keep one's word;50
 keep on ice;60
+keep on the down low;60
 keep order;50
 keep-out sign;60
 keep-out signs;60
@@ -55811,6 +55819,7 @@ keeps in line;50
 keeps in order;50
 keeps in the loop;60
 keeps it in-house;60
+keeps it on the down low;60
 keeps it PG;60
 keeps it under one's hat;50
 keeps kosher;50
@@ -55839,6 +55848,7 @@ keeps one's shirt on;50
 keeps one's side of the bargain;50
 keeps one's word;50
 keeps on ice;60
+keeps on the down low;60
 keeps order;50
 keeps pace;50
 keeps pace with;50
@@ -56011,6 +56021,7 @@ kept in line;50
 kept in order;50
 kept in the loop;60
 kept it in-house;60
+kept it on the down low;60
 kept it PG;60
 kept it under one's hat;50
 kept kosher;50
@@ -56039,6 +56050,7 @@ kept one's shirt on;50
 kept one's side of the bargain;50
 kept one's word;50
 kept on ice;60
+kept on the down low;60
 kept order;50
 kept pace;50
 kept pace with;50
