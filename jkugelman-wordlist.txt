@@ -26763,6 +26763,7 @@ did a dance;50
 did a dry run;50
 did a duet;20
 did a flip;50
+did a happy dance;60
 did a jig;50
 did all the talking;50
 did a set;50
@@ -27744,6 +27745,7 @@ do a deal;30
 do a dry run;50
 do a duet;20
 do a flip;50
+do a happy dance;60
 do a jig;50
 do-all;20
 do-alls;20
@@ -27840,6 +27842,7 @@ does a dance;50
 does a dry run;50
 does a duet;20
 does a flip;50
+does a happy dance;60
 does a jig;50
 does all the talking;50
 does a set;50
@@ -28087,6 +28090,7 @@ doing a bit;60
 doing a dance;50
 doing a dry run;50
 doing a duet;20
+doing a happy dance;60
 doing a jig;50
 doing a job on;60
 doing all the talking;50
@@ -44955,6 +44959,7 @@ happen upon;50
 happily ever after;60
 happing;40
 happy baby pose;60;Yoga asana that involves lying on the back and grasping your feet, so-called for its resemblance to a baby finding their feet
+Happy Death Day;60
 happy ever aftering;20
 happy Father's Day;60
 Happy Father's Day;0
@@ -48009,6 +48014,7 @@ Hopkinson;40;Francis Hopkinson, Declaration signer / Nalo Hopkinson, novelist
 hop on;40
 hop on board;50
 Hop on Pop;60;Dr. Seuss book
+hop on the bandwagon;60
 hop onto;40
 hopped a cab;50
 hopped a train;40;Contrived
@@ -48016,6 +48022,7 @@ hopped in;40
 hopped into;40
 hopped on;40
 hopped on board;50
+hopped on the bandwagon;60
 hopped onto;40
 hopped to;40
 hopped up on goofballs;60
@@ -48029,6 +48036,7 @@ hopping into;40
 hopping mad;60
 hopping on;40
 hopping on board;50
+hopping on the bandwagon;60
 hopping onto;40
 hopping to;40
 Hopps;40;Judy Hopps, "Zootopia" bunny cop
@@ -48043,6 +48051,7 @@ hops into;40
 hop, skip, and a jump;60
 hops on;40
 hops on board;50
+hops on the bandwagon;60
 hops onto;40
 hops to;40
 hop to;40
@@ -54896,6 +54905,7 @@ jumped bail;50
 jumped into;40
 jumped into the fray;60
 jumped on;40
+jumped on the bandwagon;60
 jumped through hoops;60
 jumper cable;50
 jumper cables;50
@@ -54913,6 +54923,7 @@ jumping-off places;60
 jumping-off point;60
 jumping-off points;60
 jumping on;40
+jumping on the bandwagon;60
 jumping popper;60;Rubber children's toy
 jumping poppers;60;Rubber children's toys
 jumping through hoops;60
@@ -54926,6 +54937,7 @@ jump jet;50
 jump jets;50
 Jumpman;50;Air Jordan logo, and a Drake hit
 jump on;40
+jump on the bandwagon;60
 jumps aboard;40
 jumps at;40
 jumps bail;50
@@ -54938,6 +54950,7 @@ jump shooters;50
 jumps into;40
 jumps into the fray;60
 jumps on;40
+jumps on the bandwagon;60
 jump-start;60
 jump-started;60
 jump starter;60
@@ -73296,6 +73309,7 @@ oh, great;60
 oh great;0
 ohh;50
 oh happy day;60
+Oh Happy Day;50;1967 gospel music song
 oh hell no;60
 oh, hi there;60
 oh hi there;0
