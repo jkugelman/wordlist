@@ -1616,6 +1616,7 @@ adiposis;40;Disease
 Adir;30
 Adirondack;50;New York mountain range, or a lawn chair
 Adirondacks;50;New York mountain range
+A Dirty Shame;50;2004 film by John Waters
 Adi Shankara;40;8th-century Indian Vedic scholar
 a dish best served cold;60;Revenge
 Aditya;40;Aditya Chopra, Bollywood filmmaker
@@ -4721,6 +4722,7 @@ Angelou;50;Maya Angelou, poet of "I Know Why the Caged Bird Sings"
 angel shot;60;Bar safety signal
 angel shots;60
 Angels Over Broadway;50;1940 noir film
+Angels with Dirty Faces;60;1938 gangster film
 Angelus;40;Christian devotion
 Angeluses;30
 angerer;30
@@ -6728,6 +6730,7 @@ ASDF;30
 ASDFGHJKL;30
 as did I;50
 as different as night and day;60
+as dirt;20
 as dull as dishwater;60
 -ase;30
 asea;50
@@ -26843,6 +26846,8 @@ did shots;50
 did so;40;Playground retort
 didst;40
 did the conga;50
+did the dirty on;60
+did the dirty work;60
 did the Lord's work;60
 did the splits;50
 did the thing;60
@@ -27286,6 +27291,7 @@ dirt and worms;60;Chocolate pudding + gummy worms
 dirt clod;50
 dirt clods;50
 dirt farming;50
+dirt magnets;60
 dirt nap;60;Death
 dirt nappie;20
 dirt-poor;60
@@ -27300,17 +27306,28 @@ dirty blondes;60
 dirty blonds;60
 dirty cop;50
 dirty cops;50
+Dirty Dancing;60
+Dirty Dancing: Havana Nights;60;2004 musical romance film
+Dirty Dancing Havana Nights;0
 dirty deed;50
 dirty deeds;50
-dirty dog;50
+Dirty Deeds Done Dirt Cheap;60;1976 studio album by AC/DC
+dirty dog;60
+dirty dogs;60
+dirty double crosser;60
+dirty double crossers;60
 Dirty Harry;60
+Dirty Harry films;50
 dirty laundry;60
 dirty liar;60
 dirty liars;60
 dirty linen;50
 dirty linens;50
+dirty little secrets;60
 dirty look;60
 dirty looks;60
+dirty magazine;60
+dirty magazines;60
 dirty mind;60
 dirty-minded;50
 dirty minds;60
@@ -27324,8 +27341,12 @@ dirty politician;50
 dirty politicians;50
 dirty politics;50
 dirty rice;50
+dirty rotten scoundrel;60
 dirty shame;50
+Dirty Shirley;60;Alcoholic Shirley Temple
+Dirty Shirleys;60;Alcoholic Shirley Temples
 dirty spoons;60;Ice cream shop jar
+Dirty Thirties;60;The 1930s, especially in reference to the Dust Bowl
 dirty trick;60
 dirty tricks;60
 dirty word;60
@@ -27886,6 +27907,8 @@ does that work;0
 does that work for you?;60
 does that work for you;0
 does the conga;60
+does the dirty on;60
+does the dirty work;60
 does the Lord's work;60
 does the Pope wear a funny hat?;60
 does the splits;50
@@ -28099,6 +28122,8 @@ doing one's worst;50
 doing poorly;50
 doing shots;50
 doing the conga;50
+doing the dirty on;60
+doing the dirty work;60
 doing the Lord's work;60
 doing the splits;50
 doing the thing;60
@@ -28683,6 +28708,8 @@ dotes on;40
 dotes upon;40
 dote upon;40
 do the conga;50
+do the dirty on;60
+do the dirty work;60
 do the Lord's work;60
 do the right thing;60
 do the splits;50
@@ -36484,6 +36511,7 @@ flannel coat;50
 flannel coats;50
 Flannery;50;Flannery O'Connor, Southern Gothic author
 Flansburgh;40;John Flansburgh, They Might Be Giants co-founder
+flap for keeping dirt off vehicle;0
 flap one's gums;60
 flapped one's gums;60
 flapping one's gums;60
@@ -40021,6 +40049,7 @@ get cute;60
 get dark;30
 get dirt on;50
 get done;50
+get down and dirty;60
 get down to brass tacks;60
 get 'em;50
 get emotional;60
@@ -40170,6 +40199,7 @@ gets cute;60
 gets dark;30
 gets dirt on;50
 gets done;50
+gets down and dirty;60
 gets down to brass tacks;60
 gets emotional;60
 gets even with;50
@@ -40346,6 +40376,7 @@ getting credit;50
 getting cute;60
 getting dark;30
 getting dirt on;50
+getting down and dirty;60
 getting down to brass tacks;60
 getting emotional;60
 gettingevenwith;60
@@ -40479,6 +40510,7 @@ get your meat hooks off me;60;"Let go!"
 get your meat hooks off of me;60;"Let go!"
 get your rear in gear;60
 get your shit together;10
+get your stinking paws off me, you damned dirty ape!;60
 Getz;40
 Getzlaf;40;Ryan Getzlaf, Anaheim Ducks captain
 Gevalia;40;Swedish coffee brand
@@ -42448,6 +42480,7 @@ got credit;50
 got cute;60
 got dark;30
 got dirt on;50
+got down and dirty;60
 got down to brass tacks;60
 go team go;60
 got emotional;60
@@ -47209,6 +47242,8 @@ hit one's stride;60
 hit parade;50
 hit parades;50
 hit pause;50
+hit pay dirt;60
+hit paydirt;0
 hit piece;60
 hit pieces;60
 hit reset;60
@@ -47227,7 +47262,10 @@ hits one's stride;60
 hit song;60
 hit songs;60
 hits out;30
+hits pay dirt;60
+hits paydirt;0
 hits snooze;50
+hits the dirt;60
 hits the pavement;60
 hits the scene;60
 hits the streets;60
@@ -47237,6 +47275,7 @@ hitter;50
 hitters;50
 hit that bell;60;YouTuber's request
 hit the bell;60;YouTuber's request
+hit the dirt;60
 hitthefoor;0
 hit the pavement;60
 Hit the Road Jack;60
@@ -47254,7 +47293,9 @@ hitting coach;60
 hitting coaches;60
 hitting like a ton of bricks;60
 hitting one's stride;60
+hitting pay dirt;60
 hitting snooze;50
+hitting the dirt;60
 hitting the pavement;60
 hitting the scene;60
 hitting the streets;60
@@ -52882,6 +52923,8 @@ it's a cryin' shame;60
 it's actually happening;60
 it's a date;60
 it's a dick move;60
+it's a dirty job;60
+it's a dirty job but someone's gotta do it;60
 it's a done deal;60
 it's a doozy;60
 it's a fair cop;60
@@ -61851,6 +61894,7 @@ lowballs;60
 low-carb diet;50
 low-carbon steel;50
 low-class;50
+lowdown dirty shame;60
 Lowe;40
 low Earth orbit;60
 low Earth orbits;60
@@ -73583,6 +73627,7 @@ Oldham;40;Will Oldham, aka Bonnie "Prince" Billy / English town
 old hat;60;Last year
 old heave-ho;60
 Old Hollywood;50
+Ol' Dirty Bastard;60
 Old King Cole;60
 old-line;50;Established, like a firm or a family
 Old Maid;60
@@ -99036,6 +99081,7 @@ strike dumb;50
 strike it rich;60
 strike one;50
 strike pay dirt;60
+strike paydirt;0
 strikes a deal with;50
 strikes a match;50
 strikes a nerve;60
@@ -101360,9 +101406,11 @@ talkaholics;40
 talk at;40
 talk back;50
 talk back to;40
+talk dirty to;60
 talked at;40
 talked back;50
 talked back to;40
+talked dirty to;60
 talked in one's sleep;50
 talked in riddles;60
 talked into;40
@@ -101377,6 +101425,7 @@ Talkin';40;"Jive Talkin'", Bee Gees hit
 talking at;40
 talking back;50
 talking back to;40
+talking dirty to;60
 talking in one's sleep;50
 talking in riddles;60
 talking into;40
@@ -101402,6 +101451,7 @@ talk on;30
 talks at;40
 talks back;50
 talks back to;40
+talks dirty to;60
 talk shit;10
 talk shop;60
 talks in one's sleep;50
@@ -102315,6 +102365,7 @@ Teemu;30;Hockey Hall of Famer Teemu Selänne
 Teemu Selänne;50;Hockey Hall of Famer (2017)
 Teemu Selanne;0
 Teena;40
+Teenage Dirtbag;50;2000 single by Wheatus
 teen angst;60
 teener;30;Teenager, or drug slang
 teeners;30;Teenagers, or drug slang
@@ -116562,6 +116613,7 @@ you need to relax;60
 you never can tell;60
 you never do anything right;60
 young children;50
+Young Dirty Bastard;50;Son of rapper Ol' Dirty Bastard
 young gun;60
 young guns;60
 Youngkin;40;Glenn Youngkin, Virginia governor
