@@ -90814,6 +90814,8 @@ seed capital;60
 seed drill;50
 seed drills;50
 seedings;40;Weird plural
+seedless watermelon;60
+seedless watermelons;60
 seedman;30;Seed merchant
 seedmen;30;Seed merchant
 seed money;50
@@ -97253,6 +97255,8 @@ squares off against;50
 Squarespace;50;Website builder
 Squaresville;60
 square the circle;60
+square watermelon;60
+square watermelons;60
 squaring off;50
 squaring off against;50
 squash a beef;60
@@ -112356,6 +112360,16 @@ water jet cutters;50
 water lilies;50
 water lily;50
 Waterloo;60
+watermelon farm;60
+watermelon farmer;60
+watermelon farmers;60
+watermelon farms;60
+watermelon helmet;60
+watermelon helmets;60
+watermelon patch;60
+watermelon patches;60
+watermelon slice;60
+watermelon slices;60
 water park;50
 water parks;50
 water polo;50
