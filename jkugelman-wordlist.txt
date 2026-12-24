@@ -823,6 +823,8 @@ about-turn;50
 about-turns;50
 above-average effect;60;Cognitive bias
 aboveboard;60
+above ground;50
+aboveground;50
 above one's pay grade;50
 above one's station;50
 above the fold;60
@@ -1511,6 +1513,7 @@ Addisonian;40;Of Addison's disease
 add'l;40;Additional
 add oil;20
 add on;50
+addon;50
 add onto;40
 addr.;30
 address code;50
@@ -3435,6 +3438,8 @@ allottees;40
 all-out response;50
 all-out responses;50
 all-out war;30
+all over;50
+allover;50
 allowed for;40
 allowed in;40
 allow for;40
@@ -5282,12 +5287,18 @@ any last requests?;60
 any last words;60
 any luck;60
 any moment now;60
+any more;50
+anymore;50
 any objections;60;"Is everyone okay with this?"
+any one;50
+anyone;50
 anyone else;60
 anyone for tennis?;50
 anyone for tennis;0
 anyone know?;60
 anyone's;50
+any place;50
+anyplace;50
 any port in a storm;60
 any reason in particular?;60
 any second now;60
@@ -5299,6 +5310,8 @@ anytime;50
 any time soon;60
 any Tom, Dick or Harry;60
 Anytown;50;Anytown USA, the generic American burg
+any way;50
+anyway;50
 anywhere, anytime;60
 anywhere else;50
 anywho;50
@@ -8129,6 +8142,8 @@ awful truth;60
 aw, go on;50
 aw hell;60
 aw hell naw;60
+a while;50
+awhile;50
 a whole lot;50
 a whole new ballgame;60
 a whole nother;60
@@ -8493,6 +8508,8 @@ bacillary white diarrhoea;10
 back a candidate;50
 back day;60
 back days;60
+back down;50
+backdown;50
 backed a candidate;50
 backed in a corner;50
 backed into;40
@@ -8842,6 +8859,8 @@ bailiffs;50
 bailing on;40
 bail on;40
 bailors;30
+bail out;50
+bailout;50
 bailsman;50
 bailsmen;50
 bails on;40
@@ -10342,6 +10361,8 @@ beat at the mercy of;20
 beat back;50
 beat cop;60
 beat cops;60
+beat down;50
+beatdown;50
 be at ease;20
 beaten at;40
 beaten at one's own game;50
@@ -12247,6 +12268,8 @@ black money;60
 Blackmore;40;Ritchie Blackmore, Deep Purple guitarist
 Blackmun;40;Harry Blackmun, justice who wrote Roe v. Wade
 black operations;50
+black out;50
+blackout;50
 Black Parade;60
 Blackpink;50;K-pop girl group
 Black Plague;60
@@ -12350,6 +12373,8 @@ blasting cap;50
 blasting caps;50
 blasting powder;60
 blast it;60
+blast off;50
+blastoff;50
 Blastoise;50;Pokeyman
 blast shelter;60
 blast shelters;60
@@ -12458,8 +12483,10 @@ blind experiment;50
 blind experiments;50
 blind man's bluff;60;Poker game where you see everyone's cards except your own
 blind man's buff;60;Blindfolded tag
+blind side;60
 blindside;60
 blindsided;60
+blind sides;60
 blindsides;60
 blind spot;50
 blind spots;50
@@ -12529,6 +12556,7 @@ block in the back;60;Football penalty
 block in the back penalties;60
 block in the back penalty;60
 block off;50
+block out;50
 blockout;50
 block parties;60
 block party;60
@@ -12613,6 +12641,8 @@ blow a kiss;50
 blow-by-blow;60
 blow-by-blow account;60
 blow-by-blow accounts;60
+blow down;50
+blowdown;50
 blowgun;60
 blowguns;60
 blowhard;60
@@ -12649,12 +12679,15 @@ blown tire;50
 blown tires;50
 blown wide open;60
 blow off;50
+blowoff;50
 blow on;40
 blow one's cool;60
 blow one's mind;60
 blow one's own horn;50
 blow one's stack;50
 blow one's top;60
+blow out;50
+blowout;50
 blow out of proportion;60
 blowpipe;60
 blowpipes;60
@@ -12686,6 +12719,8 @@ blow the lid off of;60
 blow this popsicle stand;60
 blowtorch;50
 blowtorches;50
+blow up;50
+blowup;50
 blow-up doll;60
 blow-up dolls;60
 blow up one's spot;60
@@ -13467,7 +13502,9 @@ Boötes;40;Constellation containing Arcturus
 Bootes;0
 Boothe;40;Clare Boothe Luce, playwright and diplomat / Powers Boothe, actor
 boot heel;50
+bootheel;50
 boot heels;50
+bootheels;50
 booting it;30;Make an error in fielding a grounder
 booting off;50
 booting out;50
@@ -14175,14 +14212,20 @@ BreadTubers;40;Leftist YouTube commentators
 breadwinner;60
 breadwinners;60
 break a bad;60
+break away;50
+breakaway;50
 break bad;60
 break baker;0
 break brake;0
 break bread;60
 break bread with;50
 break character;60
+break down;50
+breakdown;50
 breaker box;50
 breaker boxes;50
+break even;50
+breakeven;50
 Breakfast Baconator;60
 Breakfast Baconators;60
 breakfast buffet;60
@@ -14219,6 +14262,8 @@ break it up, you two;60
 break it up you two;0
 break loose;50
 break one's word;50
+break out;50
+breakout;50
 breakout artist;60
 breakout artists;60
 break out in a sweat;60
@@ -14247,8 +14292,12 @@ break the bank;60
 break the fourth wall;60
 break the mold;60
 break the sound barrier;60
+break through;50
+breakthrough;50
 breakthrough role;60
 breakthrough roles;60
+break up;50
+breakup;50
 breakup sex;60
 break up the band;60
 bream;40;Fish
@@ -14907,6 +14956,7 @@ brushing one's hair;50
 brushing one's teeth;50
 brush off;50
 brush-off;50
+brushoff;50
 brush-offs;50
 brush on;40
 brush one's hair;50
@@ -15179,6 +15229,8 @@ builds a fire;50
 builds consensus;60
 builds on;40
 builds up momentum;50
+build up;50
+buildup;50
 build up momentum;50
 built a consensus;50
 built a fire;50
@@ -15436,6 +15488,8 @@ burning to a crisp;60
 burning up;50
 burn one;50
 burn one's bridges;50
+burn out;50
+burnout;50
 burn rate;50
 burn rates;50
 Burns and Allen;50
@@ -15453,6 +15507,7 @@ burnt up;50
 burn unit;50
 burn units;50
 burn up;50
+burnup;50
 burn ward;50
 burn wards;50
 burpee;60
@@ -15687,6 +15742,7 @@ but that's just me;60
 but that's not all;60
 butthead;60
 butt heads;60
+buttheads;60
 butt heads with;60
 but then again;60
 Butthole Surfers;50
@@ -15741,6 +15797,8 @@ Buxtehude;40;Dieterich Buxtehude, Baroque composer
 Buxton;40;Byron Buxton, Twins outfielder / English spa town
 buy;50
 buyamap;0
+buy back;50
+buyback;50
 buy cheap, buy twice;60
 buying into;40
 buying on credit;50
@@ -15752,6 +15810,8 @@ buy into;40
 buy on credit;50
 buy on impulse;50
 buy on margin;50
+buy out;50
+buyout;50
 buys a pig in a poke;20
 buys into;40
 buys on credit;50
@@ -16150,6 +16210,8 @@ Callar;30;"Morvern Callar", Lynne Ramsay film
 Callas;40;Soprano Maria Callas
 call a spade a spade;60
 call a truce;60
+call back;50
+callback;50
 call back to;40
 call bullshit;10
 call bullshit on;10
@@ -16479,6 +16541,7 @@ camp nurses;60
 Campobello;40;Campobello Island, FDR's summer retreat
 camporee;40;Scouting jamboree
 camp out;50
+campout;50
 campouts;50
 Camp Pendleton;50
 camp stove;50
@@ -17432,6 +17495,8 @@ carry-on item;60
 carry-on items;60
 carry-on luggage;60
 Carry On Wayward Son;60
+carry over;50
+carryover;50
 car sale;50
 car sales;50
 car service;50
@@ -17631,6 +17696,8 @@ Casta diva;40;Bellini aria
 Castaneda;40;Carlos Castaneda, "The Teachings of Don Juan" author
 cast a shadow over;60
 cast a spell on;60
+cast away;50
+castaway;50
 cast a wide net;60
 casted a shadow over;60
 casted a spell on;60
@@ -17662,6 +17729,8 @@ Castle in the Sky;60;Studio Ghibli movie
 Castle on a Cloud;60;Les Mis song
 Castle Rock;60
 Castlevania;60
+cast off;50
+castoff;50
 cast one's lot with;60
 castor oil;50
 castors;20
@@ -17778,6 +17847,7 @@ cat chow;50
 catch red-handed;60
 catch strays;60
 catch up;50
+catchup;50
 catch-up mechanic;60
 catch-up mechanics;60
 catch waves;50
@@ -18634,6 +18704,8 @@ change of state;50
 change one's mind;50
 change one's tune;50
 change one's ways;60
+change over;50
+changeover;50
 changer;40
 changers;40
 changesare;0
@@ -18753,6 +18825,8 @@ Chardonnay;50;White wine
 Chardonnays;40;White wines
 Charente;30;Department in France
 charge at;40
+charge back;50
+chargeback;50
 charged at;40
 charged into;40
 charged it;20
@@ -19011,9 +19085,13 @@ checkmate in one;60
 checkmates;60
 checkmating;60
 check me out;50
+check off;50
+checkoff;50
 check on;40
 check one's privilege;60
 check one's work;50
+check out;50
+checkout;50
 checkout counter;50
 Checkpoint Charlie;60
 checks for;40
@@ -19030,6 +19108,8 @@ checksummed;50
 checksumming;50
 checks with;40
 check the oil;50
+check up;50
+checkup;50
 check with;40
 check writing;50
 check your ego at the door;60
@@ -20295,6 +20375,7 @@ clang clang clang;40
 Clannad;40;Irish folk band, or Japanese visual novel
 Clanton;30;OK Corral gunfighter
 clap back;60
+clapback;60
 Clap Back;50;2003 single by Ja Rule
 clap back at;60
 clapbacks;60
@@ -20436,6 +20517,8 @@ cleaning up one's act;50
 cleanlily;30;Weird adverb
 cleanliness is next to godliness;60
 clean living;50
+clean out;50
+cleanout;50
 cleanroom;60
 cleanrooms;60
 cleanroom suit;60
@@ -20447,6 +20530,8 @@ clean slate;50
 clean slates;50
 clean spoons;60;Ice cream shop jar
 cleans up one's act;50
+clean up;50
+cleanup;50
 clean up on aisle six;60
 clean up one's act;50
 clean up this pigsty;60
@@ -20587,6 +20672,8 @@ climax at;40
 climaxed at;40
 climaxes at;40
 climaxing at;40
+climb down;50
+climbdown;50
 climbed on;40
 climbing equipment;50
 climbing on;40
@@ -20682,6 +20769,7 @@ closed in on;40
 closed on;30
 closed one's eyes;50
 close down;50
+closedown;50
 closed shop;50
 closed system;60
 closed systems;60
@@ -20694,6 +20782,8 @@ close looks;50
 closely related;50
 close on;30
 close one's eyes;50
+close out;50
+closeout;50
 closeout sale;50
 closeout sales;50
 closes down;50
@@ -20709,6 +20799,7 @@ close the loop;50
 close to;40
 closet organizer;50
 close up;60
+closeup;60
 close-ups;60
 close up shop;60
 close-up shot;60
@@ -21514,6 +21605,8 @@ come at a cost;60
 come at me;60
 come at me, bro;60
 come at me bro;0
+come back;50
+comeback;50
 come back empty-handed;60
 come bet;50
 Come Blow Your Horn;50;1961 Neil Simon play
@@ -21527,6 +21620,8 @@ comedic props;50
 comedic timing;60
 Comedie;40;Comédie-Française, Paris theater
 comedo;20
+come down;50
+comedown;50
 come down to earth;60
 come down to the wire;60
 come down with;40
@@ -22250,6 +22345,8 @@ cooking up a scheme;60
 cooking up a storm;60
 cooking wine;50
 cooking wines;50
+cook out;50
+cookout;50
 Cook Smurf;50
 cooks the books;60
 cooks up a scheme;60
@@ -22377,6 +22474,10 @@ copper mug;50
 copper mugs;50
 copper pennies;50
 copper penny;50
+copper plate;50
+copperplate;50
+copper plates;50
+copperplates;50
 Coppertone;50;Sunscreen brand
 copper wire;50
 coppice;40;Cut back a tree to stimulate growth
@@ -22839,6 +22940,8 @@ coumis;30;Fermented dairy product
 count calories;50
 count cards;50
 Count Chocula;60
+count down;50
+countdown;50
 counted calories;50
 counted cards;50
 counted on;40
@@ -23148,6 +23251,8 @@ crab walks;50
 crack;50
 crackalackin';60
 crack and peel;50
+crack down;50
+crackdown;50
 cracked and peeled;50
 cracked on;40
 cracked the case;60
@@ -23724,6 +23829,7 @@ cross one's legs;50
 cross one's mind;50
 cross ones T's;60
 cross over;50
+crossover;50
 crossover episode;60
 crossover episodes;60
 crossover movie;50
@@ -23756,6 +23862,7 @@ cross to bear;60
 crossword;60
 crossword constructor;50
 crossword constructors;60
+cross words;60
 crosswords;60
 CrosswordTok;50;TikTok's crossword community
 crossword tournament;60
@@ -24293,14 +24400,19 @@ cut a check to;40
 cut a deal;60
 cut against the grain;60
 cut a rug;60
+cut away;50
+cutaway;50
 cutaway gag;60
 cutaway gags;60
 cut a wide swath;60
+cut back;50
+cutback;50
 cut both ways;60
 cut class;50
 Cutco;30;Kitchen brand
 cut corners;50
 cut down;50
+cutdown;50
 cut down to size;60
 Cutex;40;Nail polish remover brand
 cutey;30
@@ -24316,12 +24428,16 @@ cutman;50;Fighter's corner person
 cutmen;50
 cut me some slack;60
 cut no ice;30
+cut off;50
+cutoff;50
 cut off at the knees;60
 cut off one's nose to spite one's face;50
 cut one's losses;60
 cut one's teeth;50
 cut one's teeth on;60
 cut open;50
+cut out;50
+cutout;50
 cutpurse;60
 cutpurses;60
 cut quite a figure;60
@@ -24382,6 +24498,8 @@ cut to;40
 cut to the bone;60
 cut to the quick;60
 Cutty;40;Cutty Sark
+cut up;50
+cutup;50
 cut velvet;50
 cut weight;50
 C U When U Get There;50;1997 single by Coolio
@@ -25372,7 +25490,9 @@ dead-ball era;60
 dead balls;60
 dead batteries;60
 dead battery;60
+dead beat;60
 deadbeat;60
+dead beats;60
 deadbeats;60
 dead bodies;40
 dead body;40
@@ -25390,7 +25510,10 @@ dead-end street;60
 dead-end streets;60
 deader;50
 deadest;50
+dead eye;50
 deadeye;50
+dead eyes;50
+deadeyes;50
 deadhead;60
 deadheads;60
 dead inside;60
@@ -25414,9 +25537,11 @@ deadly sin;60
 deadly sins;60
 dead mail;60
 dead man;60
+deadman;60
 Dead Man's Curve;60;Curve in a road that has claimed lives because of numerous crashes
 dead meat;60
 dead men;60
+deadmen;60
 deadname;60
 deadnamed;60
 deadnames;60
@@ -26908,6 +27033,7 @@ die a death;50
 Die Another Day;60
 die a slow death;60
 die back;40
+dieback;40
 die Bart, die;60;Sideshow Bob tattoo
 Diebenkorn;40;Richard Diebenkorn, "Ocean Park" painter
 die by the sword;60
@@ -26930,11 +27056,12 @@ Diefenbaker;40;John Diefenbaker, Canadian prime minister
 Diefenbunker;50;Canada's Cold War nuclear bunker museum
 Diegan;40;San Diegan
 Diego;50;Diego Maradona, soccer great / Diego Rivera, muralist
-diehard;60
+Die Hard;60
+diehard;50
 Die Harder;60
 die-hard fan;60
 die-hard fans;60
-diehards;60
+diehards;50
 die-in;20
 Dielman;40;Jeanne Dielman, Chantal Akerman film heroine
 Die Lorelei;50
@@ -29100,7 +29227,11 @@ draw attention to;40
 draw a veil over;50
 draw away;40
 draw away from;40
+draw back;50
+drawback;50
 drawbridge ahead;60
+draw down;50
+drawdown;50
 draw first blood;60
 draw from;40
 Drawful;40;Jackbox drawing game
@@ -29493,9 +29624,13 @@ drop it;60
 drop-leaf table;50
 drop-leaf tables;50
 drop like flies;60
+drop off;50
+dropoff;50
 drop off the grid;60
 drop off the map;60
 drop one's aitches;30
+drop out;50
+dropout;50
 dropped a beat;50
 dropped a bombshell;60
 dropped acid;60
@@ -29868,6 +30003,8 @@ dug one's heels in;50
 dug one's own grave;50
 dugong calf;50
 dugong calves;50
+dug out;50
+dugout;50
 dug up dirt on;50
 duh;50
 Duhamel;40;Josh Duhamel, actor
@@ -33618,6 +33755,7 @@ ever heard of knocking;0
 Everlast;40;Boxing equipment brand, or the House of Pain rapper
 Everlong;40;Foo Fighters hit
 Everly;50;Everly Brothers, "Bye Bye Love" duo
+ever more;60
 evermore;60
 Evernote;50;Note-taking app
 EverQuest;50;Pioneering MMORPG
@@ -33643,8 +33781,11 @@ everyday;50
 Everyday Is a Winding Road;60;1996 single by Sheryl Crow
 everyday life;50
 Every Frame a Painting;60
+every man;60
 everyman;60
 every now and then;50
+every one;50
+everyone;50
 everyone knows;60
 everyone makes mistakes;60
 everyone's;50
@@ -34258,6 +34399,8 @@ faced facts;60
 faced it;30
 faced one's fears;50
 faced out;40
+face down;50
+facedown;50
 faced the facts;60
 faced the rap;20
 faced the wrong way;50
@@ -34275,6 +34418,8 @@ face-melting guitar solo;60
 face-melting solo;60
 face-melting solos;60
 face of evil;50
+face off;50
+faceoff;50
 face one's fears;50
 face out;40
 face paint;60
@@ -34352,6 +34497,8 @@ faculty member;50
 faculty members;50
 faculty/staff;50
 fad;50
+fade away;50
+fadeaway;50
 fadeaway jumper;60
 fadeaway jumpers;60
 fadeaway jump shot;60
@@ -34366,6 +34513,8 @@ fade from view;60
 fade in;50
 fade into;40
 fade into the background;60
+fade out;50
+fadeout;50
 fades from memory;60
 fades from view;60
 fades in;50
@@ -34418,6 +34567,8 @@ failed at;40
 failed to see;50
 failing at;40
 failing to see;50
+fail over;50
+failover;50
 fail-safe;50
 fail-safes;50
 fails at;40
@@ -34523,6 +34674,8 @@ Fallada;40;Hans Fallada, German novelist
 fall all over oneself;60
 fall all over oneself apologizing;50
 fall at the feet of;60
+fall back;50
+fallback;50
 fallback plan;50
 fallback plans;50
 fallback position;60
@@ -34558,6 +34711,8 @@ falling upon;40
 Fallingwater;50;Frank Lloyd Wright's house over a waterfall
 fall in line;60
 fall into;40
+fall off;50
+falloff;50
 fall off one's chair;50
 fall-off-the-bone;60
 Fall of the House of Usher;60
@@ -34565,6 +34720,8 @@ Fallon;50
 fall on;40
 fall on one's face;60
 fall on one's sword;50
+fall out;50
+fallout;50
 fall out of love;50
 fallout shelter;60
 fallout shelters;60
@@ -34735,6 +34892,8 @@ Farah;40;Mo Farah, Olympic distance runner
 Faramir;40;Boromir's brother in "The Lord of the Rings"
 far and away;50
 farandole;30;French dance
+far away;50
+faraway;50
 far be it;40
 Farber;40;Sidney Farber, namesake of the Dana-Farber Cancer Institute
 far beyond;50
@@ -35124,7 +35283,9 @@ feasts upon;50
 feast upon;50
 feather;50
 feather bed;50
+featherbed;50
 feather beds;50
+featherbeds;50
 feather boa;60
 feather boas;60
 feathered bangs;60
@@ -35207,6 +35368,8 @@ fee;50
 Feebles;40;"Meet the Feebles," Peter Jackson puppet film
 feed a cold;50
 feed a cold starve a fever;60
+feed back;50
+feedback;50
 feedback loop;60
 feedback loops;60
 feed in;40
@@ -35733,6 +35896,8 @@ Figaro;50;Barber of opera / Paris newspaper
 Figgis;40;Cyril Figgis, "Archer" character / Mike Figgis, director
 fight against;40
 fight a losing battle;60
+fight back;50
+fightback;50
 fight crime;60
 fight dirty;60
 fighter jet;60
@@ -36518,6 +36683,7 @@ flamenco music;60
 flamens;20;Ancient Roman priests
 Flame on;60;Human Torch's catchphrase
 flame out;50
+flameout;50
 flame retardant;50
 flames out;50
 flame war;60
@@ -36560,6 +36726,8 @@ flares at;20
 flare star;50
 flare stars;50
 flaring at;20
+flash back;50
+flashback;50
 Flashdance;50;1983 dance movie
 flashest;30
 flash flood;50
@@ -36952,6 +37120,10 @@ Fluxus;30;Neo-Dada art movement
 fly;50
 fly a kite;50
 fly at;40
+fly away;50
+flyaway;50
+fly by;50
+flyby;50
 fly-by-night;60
 fly-by-night operation;60
 fly-by-night operations;60
@@ -36998,6 +37170,7 @@ fly off the shelves;60
 fly open;50
 fly out;40
 fly over;50
+flyover;50
 flyover state;60
 flyover states;60
 fly swatter;50
@@ -37681,6 +37854,7 @@ Fourplay;40;Jazz supergroup
 four p.m.;50
 four PM;0
 four square;60
+foursquare;60
 four-star review;60
 four-star reviews;60
 four-string banjo;60
@@ -37957,10 +38131,12 @@ freer;50
 free radical;50
 free radicals;60
 free ride;60
+freeride;60
 free rider;60
 free rider problem;60
 free riders;60
 free rides;60
+freerides;60
 freeroll;60
 freerolled;60
 freerolling;60
@@ -38008,6 +38184,8 @@ freewheeler;60
 freewheelers;60
 Freewheelin' Bob Dylan;60;1963 studio album by Bob Dylan, with "The"
 freewheeling;60
+free will;60
+freewill;60
 freez;30;Tastee-Freez restaurant, practically defunct
 freeze frame shot;60
 freeze frame shots;60
@@ -38475,6 +38653,7 @@ fuck this;10
 fuckton;10
 fucktons;10
 fuck up;10
+fuckup;10
 fuckwit;10
 fuck with;10
 fuckwits;10
@@ -39285,11 +39464,13 @@ gas hogs;60
 gas jet;50
 gas jets;50
 Gaskell;40;Elizabeth Gaskell, "North and South" novelist
+gas light;60
 gaslight;60
 gaslighted;60
 gaslighter;60
 gaslighters;60
 gaslighting;60
+gas lights;60
 gaslights;60
 gaslit;60
 gasman;40
@@ -40060,6 +40241,8 @@ get a tip;50
 get a toehold;60
 get attached;40
 get attached to;40
+get away;50
+getaway;50
 getaway car;60
 getaway driver;60
 getaway spot;60
@@ -40535,6 +40718,8 @@ Getty;50;J. Paul Getty, oil tycoon / Estelle Getty, "Golden Girls" actress
 Getty Images;50
 Gettysburg;50;Civil War battle site
 get ugly;60
+get up;50
+getup;50
 get up and down;60;In golf, get in the hole in two strokes
 get up steam;20;Made up
 get used to it;60
@@ -40939,8 +41124,12 @@ give a piece of one's mind;60
 give a say;50
 give a say to;40
 give a statement;60
+give away;50
+giveaway;50
 give a wide berth;60
 give a wrong idea;20
+give back;50
+giveback;50
 give ear;40
 give ear to;40
 give 'em a hand;60
@@ -41126,6 +41315,10 @@ glass chins;60
 Glass City;40;Toledo, Ohio nickname
 Glasse;40;Hannah Glasse, 18th-century cookbook author
 glasses of wine;50
+glass house;50
+glasshouse;50
+glass houses;50
+glasshouses;50
 glassie;40;Marble made of glass
 glass jaw;60
 glass jaws;60
@@ -41236,6 +41429,7 @@ glow-in-the-dark;60
 glows in the dark;60
 glow up;60
 glow-up;60
+glowup;60
 glow-ups;60
 Gloxinia;30;Flower genus
 GloZell;40;GloZell Green, YouTube personality
@@ -43207,7 +43401,9 @@ Green Bay Wisconsin;0
 green bean casserole;60
 green bean casseroles;60
 green belt;60
+greenbelt;60
 green belts;60
+greenbelts;60
 Greenberg;40;Hank Greenberg, Tigers slugger
 Greenblatt;40;Stephen Greenblatt, "The Swerve" author
 green business;50
@@ -43522,6 +43718,8 @@ ground frost;50
 groundhog;60
 Groundhog Day;60
 groundhogs;60
+ground out;50
+groundout;50
 ground oven;60;Simple, ancient cooking structure
 ground ovens;60
 ground score;60;Something that fell out of someone's pocket, say at a carnival
@@ -44805,9 +45003,15 @@ hand mirror;50
 hand mirrors;50
 hand model;50
 hand models;50
+hand off;50
+handoff;50
 hand of God;60;Maradona goal
 hand on heart;60
 hand or eye;20
+hand out;50
+handout;50
+hand over;50
+handover;50
 hand over hand;50
 hand over heart;50
 hand over to;40
@@ -44897,7 +45101,11 @@ hang on every word;60
 hang on, hear me out;60
 hang on tight;60
 hang onto;40
+hang out;50
+hangout;50
 hang out with;40
+hang over;50
+hangover;50
 hangry;60
 Hangsaman;40;Shirley Jackson novel
 hangs around with;40
@@ -45093,6 +45301,8 @@ hard-hitting questions;60
 Hardin;40;John Wesley Hardin, Old West outlaw
 Harding;50;Warren G. Harding, 29th president / Tonya Harding, skater
 hard labor;50
+hard line;50
+hardline;50
 hard lot;50
 hard lots;50
 hard luck stories;60
@@ -46872,6 +47082,8 @@ hide-a-bed;60
 hide-a-beds;60
 Hideaki;40;Hideaki Anno, "Evangelion" creator
 hide-and-go-seek;60
+hide away;50
+hideaway;50
 hide from;40
 hi-def TV;40
 hi-def TVs;40
@@ -46884,6 +47096,8 @@ hide me;20
 Hideo;40;Hideo Kojima of Metal Gear Solid, baseball's Hideo Nomo
 Hideo Kojima;60;Hideo Kojima of Metal Gear Solid
 hide one's light under a bushel;50
+hide out;50
+hideout;50
 hider;30
 hiders;30
 hides from;40
@@ -46972,6 +47186,7 @@ high jumpers;50
 high jumping;50
 high jumps;50
 high life;60
+highlife;60
 highly effective;50
 highly qualified;50
 highly respected;60
@@ -47519,9 +47734,12 @@ Holbrook;40
 hold at arms length;60
 hold a torch;50
 hold back;50
+holdback;50
 hold dear;60
 Holden;50;Holden Caulfield, "Catcher in the Rye" narrator / William Holden, actor
 hold everything;60
+hold fast;50
+holdfast;50
 hold firm;60
 hold forth about;40
 holding at arms length;60
@@ -47561,6 +47779,10 @@ hold on one second;60
 hold onto;40
 hold on to me;50
 hold onto your butts;60
+hold out;50
+holdout;50
+hold over;50
+holdover;50
 hold, please;60
 holds at arms length;60
 holds a torch;50
@@ -47589,6 +47811,7 @@ hold the key to;50
 hold the phone;60
 hold to;40
 hold up;60
+holdup;60
 hold up a sec;60
 hold up a second;60
 hold vigil;50
@@ -47981,6 +48204,7 @@ hook shot;60
 hook shots;60
 hooks up;60
 hook up;50
+hookup;50
 hookups;50
 hooliganism;60
 Hoople;40;Mott the Hoople
@@ -48272,6 +48496,7 @@ hot desked;0
 hot desking;60
 hot desks;60
 hot dog;50
+hotdog;50
 hot dog bun;60
 hot dog buns;60
 hot dog eating contest;60
@@ -48282,6 +48507,7 @@ hotdog it;60
 hot dog roll;50
 hot dog rolls;50
 hot dogs;50
+hotdogs;50
 hot dogs, get your hot dogs;60;Ballpark vendor's cry
 hotdogs it;60
 hotel bar;60
@@ -48416,8 +48642,10 @@ hot-waxes;50
 hot-waxing;50
 hot wing;50
 hot wings;50
+hot wire;60
 hotwire;60
 hotwired;60
+hot wires;60
 hotwires;60
 hotwiring;60
 hot yoga;60
@@ -50974,6 +51202,8 @@ in bed;50;Words to add to a fortune cookie fortune
 in bed with;50
 InBev;40;Anheuser-Busch InBev, brewing giant
 in blue;20
+in bounds;50
+inbounds;50
 Inc.;50
 Inc;0
 Inca;50;Andean empire
@@ -51301,6 +51531,8 @@ inflicted on;40
 inflicting on;40
 inflict on;40
 inflicts on;40
+in flight;50
+inflight;50
 in-flight entertainment;60
 influencer;60
 influencers;60
@@ -51467,6 +51699,8 @@ inlas;20
 in late;40
 in leaf;40;Blooming with foliage
 in left;30;As in baseball
+in line;50
+inline;50
 in line for;40
 inline skate;60
 inline skates;60
@@ -51858,6 +52092,8 @@ intimaters;40
 intimates;50
 Intimissimi;40;Italian lingerie brand
 intl.;40
+in to;50
+into;50
 intoner;30
 intoners;30
 in too deep;60
@@ -56367,6 +56603,9 @@ Kia Spectras;50
 kibbitz;60
 Kickapoo;40;Great Lakes tribe
 kick ass;60
+kickass;60
+kick back;50
+kickback;50
 kickball;60
 kickbox;50
 kickboxed;50
@@ -56388,11 +56627,14 @@ kicking off one's shoes;50
 kicking one's heels;50
 kicking out;50
 kicking up one's heels;60
+kick off;50
+kickoff;50
 kick off one's shoes;50
 kickoff return;50
 kickoff returns;50
 kick one's heels;50
 kick out;50
+kickout;50
 kicks ass;60
 kicks butt;60
 kicks off one's shoes;50
@@ -56918,6 +57160,10 @@ Knights Who Say "Ni!";60
 knights who say Ni;0
 knives;50
 Knives Out;60
+knock about;50
+knockabout;50
+knock down;50
+knockdown;50
 knockdown-dragout;60
 knockdown-dragout fight;60
 knockdown-dragout fights;60
@@ -56933,8 +57179,11 @@ knocking it out of the park;60
 knocking off early;60
 knocking on;40
 knock it out of the park;60
+knock off;50
+knockoff;50
 knock off early;60
 knock on;40
+knock out;60
 knockout;60
 knockout punch;60
 knockout punches;60
@@ -58777,11 +59026,16 @@ lay low;50
 Laymon;40;Kiese Laymon, author of "Heavy"
 Layne;40;Layne Staley, Alice in Chains singer / KiKi Layne, actress
 lay odds;50
+lay off;50
 layoff;50
 layoffs;50
 lay on;40
 lay one's hands on;50
 lay on the line;60
+lay out;50
+layout;50
+lay over;50
+layover;50
 lays anchor;50
 lays an egg;60
 lays awake;50
@@ -58808,6 +59062,8 @@ lays to rest;60
 lay to;20;Dock
 Layton;40;Professor Layton, puzzle game sleuth / Jack Layton, Canadian NDP leader
 lay to rest;60
+lay up;50
+layup;50
 La-Z;20
 Lazar;20;Leper
 lazaret;30;Quarantine station
@@ -58900,6 +59156,8 @@ leading to;40
 leading up;40
 leading up to;40
 lead into;40
+lead off;50
+leadoff;50
 leads in;40
 leads into;40
 leads to;40
@@ -59244,6 +59502,7 @@ left of centre;20
 left on;40
 left on read;60
 Leftorium;60;Ned Flanders's left-handed store
+left over;50
 leftover;50
 leftovers;50
 left-right;50
@@ -59671,6 +59930,8 @@ let at;40
 let back in;40
 letch;10
 letches;10
+let down;50
+letdown;50
 let down one's guard;50
 let down one's hair;50
 let 'em;30
@@ -59877,6 +60138,8 @@ lettre;30
 lettres;30
 Letts;20
 lettuce;50
+let up;50
+letup;50
 let up on;40
 letups;30
 leu;20
@@ -60224,6 +60487,8 @@ Life the Universe and Everything;60
 Liffey;40;Dublin river
 Lifschitz;40;???
 Lifshitz;40;Evgeny Lifshitz, physicist and Landau's coauthor
+lift off;50
+liftoff;50
 lift ticket;60
 lift tickets;60
 lift with your legs;60
@@ -60540,6 +60805,8 @@ line spacing;50
 lines up for;40
 line three;40
 line two;40
+line up;50
+lineup;50
 line up for;40
 Ling;40
 Lingala;40;Congolese language
@@ -60569,6 +60836,8 @@ Linkoping;0
 link rot;60
 links to;40
 link to;40
+link up;50
+linkup;50
 linlr;0
 Linn;40;Linn County, Iowa / Scottish word for a waterfall
 Linnaean;40;Of Linnaeus's classification system
@@ -61032,6 +61301,7 @@ loading screen tip;60
 loading screen tips;60
 load-in time;50;Time during which musicians start carrying all of their gear into a venue for a show
 load-in times;50;Times during which musicians start carrying all of their gear into a venue for a show
+load out;50
 loadout;50
 loadouts;50
 loads in;40
@@ -61141,6 +61411,7 @@ lock behind bars;50
 lock de-icer;50
 lock de-icers;50
 lock down;50
+lockdown;50
 lockdowns;50
 Locke;50;John Locke, Enlightenment philosopher
 Lockean;40;Of philosopher John Locke
@@ -61171,6 +61442,8 @@ Locklear;50;Heather Locklear, "Melrose Place" star
 locklet;40;Little lock of hair
 locklets;40
 lock onto;40
+lock out;50
+lockout;50
 locks away;40
 locks behind bars;50
 locks it up;50
@@ -61179,6 +61452,8 @@ locks onto;40
 locks the doors;50
 lock the doors;50
 Locktober;40;October-long chastity challenge
+lock up;50
+lockup;50
 Lockwood;40;Patricia Lockwood, "Priestdaddy" author
 Loco Beach Coconut;60
 Loco Beach Coconuts;60;Banana Ball team
@@ -61236,13 +61511,19 @@ logical fallacy;60
 logicprograming;0
 logier;20;More lethargic
 logiest;20;Most lethargic
+log in;50
+login;50
 login required;50
 log into;40
+log off;50
+logoff;50
 logogram;40
 logograph;40
 logomachies;40
 logomachy;40;Argument about words
 logomania;50
+log on;50
+logon;50
 log onto;40
 logophile;60
 logophiles;60
@@ -61252,6 +61533,8 @@ logophobe;50
 logophobes;50
 logophobia;50
 logophobic;50
+log out;50
+logout;50
 log ride;60
 log rides;60
 logroll;60
@@ -61478,6 +61761,8 @@ look me in the eye;60
 look me in the eye and say that;60
 look one's age;50
 look one's best;50
+look out;50
+lookout;50
 look out for;40
 look out for number one;60
 lookout man;60
@@ -61517,6 +61802,8 @@ looks to;40
 looks up to;50
 look the fool;50
 look to;40
+look up;50
+lookup;50
 look up to;50
 look what I drew;60
 look what they need just to mimic a fraction of our power;60
@@ -61536,6 +61823,7 @@ Looney;50;Looney Tunes
 loonie bar;50;Canadian wedding or event bar where guests pay $1 or $2 for drinks
 loonie bars;50;Canadian wedding or event bars where guests pay $1 or $2 for drinks
 loop back;50
+loopback;50
 looped back;50
 looped over;40
 loopgnimmiws;0
@@ -63426,6 +63714,8 @@ make one's mark;60
 make one's mind up;60
 make one's presence felt;50
 make one's way;50
+make over;50
+makeover;50
 makeover montage;60
 makeover montages;60
 make plans;50
@@ -63522,6 +63812,7 @@ make the scene;60
 make three pointer;20
 make time;50
 make time for;50
+make up;50
 makeup;50
 makeup bag;60
 makeup bags;60
@@ -64380,6 +64671,8 @@ Marjory;40;Marjory Stoneman Douglas, Everglades defender
 Mark Antony;60;Roman politician and general (83–30 BC)
 Mark Cuban;50
 Mark Dery;50;Journalist who coined "Afrofuturism"
+mark down;50
+markdown;50
 marker gene;50
 marker genes;50
 marker pen;50
@@ -64413,6 +64706,8 @@ Markov;40;Andrey Markov, of the Markov chain
 Markova;40;Alicia Markova, British ballerina
 Mark Rober;40;YouTuber, engineer, inventor, and educator
 marks of shame;60
+mark up;50
+markup;50
 Markus;40
 Markus Persson;50;Creator of Minecraft
 Marky;40
@@ -64671,6 +64966,7 @@ mashie;30;Five-iron
 mashies;30
 mash in;40
 mashing in;40
+mash up;50
 mashup;50
 mashups;50
 masked figure;60
@@ -64817,6 +65113,8 @@ Match Day;60;Day when medical graduates are matched with residencies
 Match Days;60
 matching pair;50
 matching pairs;50
+match up;50
+matchup;50
 mat down;50
 Mateen;40;Mateen Cleaves, NCAA champion point guard
 mate in one;50
@@ -65023,6 +65321,8 @@ Mayans;50;Mesoamerican civilization
 Mayas;40;Mesoamerican people
 Maybach;40;Luxury car marque
 Maybachs;40;Ultra-luxury Mercedes cars
+may be;50
+maybe;50
 maybe don't;60
 maybe it's for the best;60
 maybe it's just me;60
@@ -65499,6 +65799,8 @@ means to;40
 means to an end;60
 Mean Streets;60
 Mean Team;60;"Space Jam" bad guys
+mean time;50
+meantime;50
 mean to;40
 meant to;40
 Meany;40;Owen Meany, John Irving title character / Bugs Meany, Encyclopedia Brown rival
@@ -65731,6 +66033,8 @@ meets one's match;50
 meets one's Waterloo;50
 meets payroll;50
 meets with;40
+meet up;50
+meetup;50
 meet with;40
 meg;50
 Megabus;40;Budget bus line
@@ -65901,6 +66205,8 @@ Melpomene;30;Greek goddess of tragedy
 Melquiades;40;Gypsy sage of "One Hundred Years of Solitude"
 Melrose;40;"___ Place" / L.A. avenue
 Mel's;30;Plural name
+melt down;50
+meltdown;50
 melted hearts;60
 melted in one's mouth;60
 melted one's heart;50
@@ -74020,6 +74326,7 @@ on-ball;40
 on being;30
 On Beyond Zebra;60;Dr. Seuss book
 on blast;60
+on board;50
 onboard;50
 onboarding;50
 on board with;40
@@ -74353,6 +74660,8 @@ onlaid;20;Laid on top (rare past tense)
 on late;40;Like late night TV
 on layaway;50
 onliest;40;Only, informally
+on line;50
+online;50
 online auction;50
 online auctions;50
 online banking;60
@@ -74431,8 +74740,10 @@ on sale at;30
 on sea;20
 on second;40
 onsen;40;Japanese hot springs
+on set;50
 onset;50
 onsetov;0
+on sets;50
 onsets;50
 on skid row;50
 OnStar;40;GM in-car assistance service
@@ -74483,6 +74794,8 @@ on third;30
 on three;60
 on tilt;60
 Ontkean;40;Michael Ontkean, "Twin Peaks" sheriff
+on to;50
+onto;50
 on toe;40
 ontogeny;30
 on TV;40
@@ -77210,6 +77523,8 @@ Pax Romana;50
 Paxton;40;Bill Paxton, actor
 pay;50
 pay at the pump;50
+pay back;50
+payback;50
 paybacks;40
 payback's a bitch;10
 pay cut;60
@@ -77242,11 +77557,15 @@ Payne;40;Max Payne, video game hero / Payne Stewart, golfer
 Paynes;30;Plural last name
 paynim;20;Heathen, archaic
 paynims;20;Heathens, archaic
+pay off;50
+payoff;50
 pay one's dues;60
 pay one's fair share;50
 pay one's respects;50
 pay one's way;50
 pay or play;60
+pay out;50
+payout;50
 PayPal;50;Online payment service
 pay-per-view;50
 pay retail;50
@@ -78643,6 +78962,8 @@ pickle juice;60
 Picklesburgh;50;Pittsburgh pickle festival
 pickle spear;60
 pickle spears;60
+pick off;50
+pickoff;50
 pick one's battles;50
 pick one's nose;50
 pickpocket;50
@@ -78663,6 +78984,8 @@ picks up the check;50
 picks up the pieces;60
 picks up the tab;50
 pick teams;50
+pick up;50
+pickup;50
 pickup artist;10
 pickup artists;10
 pickup joint;50
@@ -78838,6 +79161,8 @@ piles in;40
 piles into;40
 piles on;40
 piles onto;40
+pile up;50
+pileup;50
 pileus;30;Mushroom cap
 pili;20
 piling in;40
@@ -78916,6 +79241,7 @@ pinch me;60
 pinch of salt;50
 Pinchot;40;Gifford Pinchot, first US Forest Service chief
 pinch pennies;60
+pinchpennies;60
 pinch point;60
 pinch points;60
 pinch run for;40
@@ -79447,6 +79773,8 @@ play along at home;60
 play a role;60
 playas;40
 play at;40
+play back;50
+playback;50
 Playboi;40;Playboi Carti, rapper
 playbook;50
 playbooks;50
@@ -79535,6 +79863,8 @@ playmaking;50
 play mats;50
 Playmobil;40;German toy figure brand
 play nice;60
+play off;50
+playoff;50
 play on;40
 play one's cards right;50
 plays a gig;40
@@ -79589,6 +79919,8 @@ play that funky music white boy;60
 play the clown;60
 play the hand one's dealt;50
 play the slots;60
+play through;60
+playthrough;60
 play to;40
 play to one's strengths;50
 play to the balcony;60
@@ -79748,6 +80080,8 @@ plugged nickels;50
 plugger;40
 pluggers;40
 plugging into;40
+plug in;50
+plugin;50
 plug into;40
 plug nickel;50;Worthless amount
 plugola;50
@@ -80536,6 +80870,8 @@ popularizer;50
 popular science;60
 population centre;20
 population centres;20
+pop up;50
+popup;50
 pop-up ad;60
 pop-up ads;60
 pop-up book;60
@@ -81453,6 +81789,7 @@ printing presses;50
 printing up;40
 print issue;30;As Rex points out, it's "print edition"
 print issues;30
+print out;50
 printout;50
 prints out;40
 prints up;40
@@ -82106,8 +82443,12 @@ Pulitzers;50;Journalism and letters prizes
 pull a rabbit out of a hat;60
 pull at;40
 pull a uey;50
+pull back;50
+pullback;50
 pull day;50
 pull days;50
+pull down;50
+pulldown;50
 pulled a rabbit out of a hat;60
 pulled at;40
 pulled a uey;50
@@ -82151,6 +82492,8 @@ pull on;40
 pull one's punches;60
 pull one's socks up;50
 pull one's weight;50
+pull out;50
+pullout;50
 pull out all the stops;60
 pull out by the roots;50
 pull out of;40
@@ -82158,6 +82501,8 @@ pullout sofa;60
 pullout sofa bed;60
 pullout sofa beds;60
 pullout sofas;60
+pull over;50
+pullover;50
 pull rank;60
 pull rank on;60
 pull request;60
@@ -82228,6 +82573,7 @@ punch list;50
 punch lists;50
 punch-out;50;Capable of being punched out, like paper
 Punch-Out!!;50;Nintendo boxing video game series
+punch out;40
 punchout;40;Baseball strikeout
 punch out early;60
 punchouts;40;Baseball strikeouts
@@ -82342,6 +82688,8 @@ Pursuit of Happyness;50
 Puscifer;40;Maynard James Keenan's band
 push;50
 Pusha;40;Pusha T, rapper
+push back;60
+pushback;60
 push bike;50
 push bikes;50
 push day;50
@@ -82361,6 +82709,8 @@ push mowers;50
 push notification;60
 push notifications;60
 push one's luck;50
+push over;50
+pushover;50
 Pushover Smurf;50
 Push Pop;50
 push pop;0
@@ -84218,6 +84568,8 @@ readorn;30
 readorned;30
 readorning;30
 readorns;30
+read out;50
+readout;50
 reads ahead;50
 reads in bed;60
 reads into;40
@@ -84724,8 +85076,10 @@ red light;50
 red light camera;60
 red light cameras;60
 red lights;50
+red line;60
 redline;60
 redlined;60
+red lines;60
 redlines;60
 redlining;60
 Red Lobster;60
@@ -84797,7 +85151,9 @@ Red Scare;60
 red scare;0
 Red Shell;60;Mario Kart powerup
 Red Shells;60
+red shirt;60
 redshirt;60
+red shirts;60
 redshirts;60
 red Solo cup;60
 red Solo cups;60
@@ -87281,6 +87637,8 @@ roll a cigar;50
 roll again;60
 Rolland;40;Romain Rolland, French Nobel novelist
 roll a two;20
+roll back;50
+rollback;50
 roll by;40
 roll cage;50
 roll cages;50
@@ -87344,6 +87702,10 @@ roll of tape;50
 roll-on;50;Roll-on deodorant
 roll one's eyes;50
 roll one's own;50
+roll out;50
+rollout;50
+roll over;50
+rollover;50
 roll over a CD;30;Green paint
 roll over and play dead;60
 roll over an IRA;30;Green paint
@@ -87824,8 +88186,14 @@ round kicks;40
 round of drinks;60
 round peg in a square hole;60
 rounds of drinks;60
+round table;60
+roundtable;60
+round tables;50
+roundtables;50
 'round these parts;60
 Roundtree;40;Richard Roundtree, star of "Shaft"
+round up;50
+roundup;50
 Rourke;40;Mickey Rourke, "The Wrestler" star
 rouser;40;Rabble ___
 rousers;40
@@ -88138,6 +88506,8 @@ Rumsfeld;50;Donald Rumsfeld, defense secretary
 rumspringa;50
 Rumspringa;0
 run;50
+run about;50
+runabout;50
 run a close second;60
 run a close second to;50
 run afoul;50
@@ -88145,12 +88515,16 @@ run a light;50
 run along;50
 run along now;60
 run a mile;50;Flee: UK idiom
+run around;50
+runaround;50
 run around in circles;50
 run around with;40
 run as administrator;60
 run a scam;50
 run at;40
 run a tab;50
+run away;50
+runaway;50
 run away with;50
 run behind;50
 runcible;20
@@ -88158,6 +88532,7 @@ run cold;50
 Rundgren;40;Todd Rundgren, "Hello It's Me" singer
 rundle;30;Ladder rung
 rundles;30;Ladder rungs
+run down;50
 rundown;50
 runed;50
 RuneScape;60
@@ -88243,6 +88618,8 @@ Runnymede;50;Meadow where the Magna Carta was sealed
 runny nose;60
 runny-nosed;60
 runny noses;60
+run off;50
+runoff;50
 run-on;50
 run on empty;50
 run one's mouth;60
@@ -90416,6 +90793,7 @@ Screwtape;50;"The Screwtape Letters" demon
 screw the pooch;60
 screw this;60
 screw up;50
+screwup;50
 screw-ups;50
 Scriabin;40;Russian composer Alexander Scriabin (1872-1915)
 Scribd;40;Ebook subscription service
@@ -91206,8 +91584,12 @@ selling to;40
 selling up;40
 sell like hotcakes;60
 sell me this pen;60
+sell off;50
+selloff;50
 sell one's soul;60
 Sellotape;40;British sticky tape brand
+sell out;50
+sellout;50
 sells a bill of goods;60
 sell salt to a slug;60
 sells at;40
@@ -91671,6 +92053,8 @@ set ahead;40
 set at;40
 set a top;40
 set a trap for;50
+set back;50
+setback;50
 set boundaries;60
 set design;60
 setenta;40
@@ -91700,7 +92084,9 @@ set out for;40
 set piece;60
 set pieces;60
 set point;50
+setpoint;50
 set points;50
+setpoints;50
 sets a course;50
 sets a course for;50
 sets aflame;50
@@ -91761,6 +92147,8 @@ settling into;40
 set-to;40
 set-top;50
 set-tos;40
+set up;50
+setup;50
 setup man;50;Relief pitcher who regularly pitches before the closer
 setup men;50;Relief pitchers who regularly pitch before the closer
 set upon;40
@@ -92072,6 +92460,8 @@ Shaivism;40;Shiva-centered Hindu tradition
 Shaivist;40;Worshipper of Shiva
 Shaivists;40;Worshippers of Shiva
 shaka;40
+shake down;50
+shakedown;50
 shake glass tooth;0
 shake it off;60
 Shake It Off;60;Taylor Swift song
@@ -92082,6 +92472,8 @@ shake on;40
 shake one's booty;60
 shake one's head;50
 shake one's moneymaker;50
+shake out;50
+shakeout;50
 Shakermaker;40;Oasis song
 shakes on;40
 shakes one's booty;60
@@ -92769,6 +93161,7 @@ S-hooks;30
 Shoop;40;Salt-N-Pepa hit, or the Shoop Shoop Song
 shoos in;20
 shoot around;40
+shootaround;40
 shoot at;40
 shoot blanks;50
 shoot by;40
@@ -92810,6 +93203,8 @@ shooting the shit;10
 shoot off;50
 shoot one's mouth off;60
 shoot one's shot;50
+shoot out;50
+shootout;50
 shoot pool;50
 shoots around;40
 shoots at;40
@@ -93000,6 +93395,8 @@ showboated;60
 showboater;60
 showboating;60
 showboats;60
+show down;50
+showdown;50
 showed a profit;60
 showed one's age;50
 showed one's ass;50
@@ -93189,7 +93586,13 @@ shuriken;60
 shurikens;60
 shush;50
 Shuster;40;Joe Shuster, Superman co-creator
+shut down;50
+shutdown;50
 Shute;20;Author Nevil
+shut off;50
+shutoff;50
+shut out;50
+shutout;50
 Shutterfly;50;Photo printing service
 Shutterstock;50;Stock photo site
 shut the front door;60;"No way!"
@@ -93468,6 +93871,7 @@ sign language;50
 sign of affection;60
 sign off;50
 sign-off;50
+signoff;50
 sign off on;40
 sign-offs;50
 sign of life;60
@@ -93498,6 +93902,8 @@ signs of weakness;60
 signs of what's to come;60
 signs one's life away;60
 signs onto;40
+sign up;50
+signup;50
 Sigourney;50;Sigourney Weaver, "Alien" star
 Sigrid;40;Sigrid Undset, Nobel-winning novelist
 Sigrid Undset;40;1928 literature Nobelist
@@ -94613,7 +95019,10 @@ sleep mode;60
 sleep on;40
 sleep on it;60
 sleep out;30
+sleepout;30
 sleep outs;30
+sleep over;50
+sleepover;50
 sleep sack;50
 sleep sacks;50
 sleeps around;50
@@ -94783,6 +95192,8 @@ slow danced;60
 slow dances;60
 slow dancing;60
 Slowdive;40;Shoegaze band
+slow down;50
+slowdown;50
 slow driver;60
 slow drivers;60
 slow fashion;60
@@ -94938,6 +95349,8 @@ smash into;40
 Smash Mouth;60;"All Star" rock band
 Smashnova;30;Anna Smashnova, Israeli tennis player
 smash that like button;60;YouTuber's request
+smash up;50
+smashup;50
 Smaug;40;"The Hobbit" dragon
 smaze;30;Smoke/haze mix
 Sméagol;50;Gollum's original name
@@ -95153,6 +95566,8 @@ Snake River;60
 Snakes and Ladders;60
 snakes in the grass;60
 snap at;40
+snap back;50
+snapback;50
 snap-brim;50
 snap brim;0
 snap-brim hat;50
@@ -95863,6 +96278,8 @@ so mean;60
 somebody finally said it;60
 somebody once told me;60
 Somebody That I Used to Know;60;Gotye song
+some day;50
+someday;50
 some friend;60
 some friend you are;60
 some nerve you have;60
@@ -95870,6 +96287,8 @@ some nerve you've got;60
 someone once said;60
 someone's;50
 some other;50
+some place;50
+someplace;50
 Somers;40
 Somerset;50;English county, or W. Somerset Maugham
 Somerville;40;City next door to Cambridge, Massachusetts
@@ -95893,7 +96312,11 @@ some things you never get used to;60
 something to go on;60
 Something Wicked This Way Comes;60
 something wrong;60
+some time;50
+sometime;50
 sometimes you feel like a nut, sometimes you don't;60;Jingle for Almond Joy and Mounds
+some way;50
+someway;50
 somewhen;40
 somewhere along the line;60
 Sominex;40;Antihistamine brand
@@ -96666,6 +97089,8 @@ speed tests;60
 speed to;40
 speed trap;50
 speed traps;50
+speed up;50
+speedup;50
 Speedwagon;50;REO ___, "Keep On Loving You" band
 Speedwagons;40;REO Speed Wagon trucks
 Speer;20;Nazi Albert Speer
@@ -96827,6 +97252,8 @@ Spillers;40;Hortense Spillers, literary scholar
 spilling one's guts;50
 spill it;60
 spill one's guts;50
+spill over;50
+spillover;50
 spills one's guts;50
 spilth;20;Archaic spill
 spilt milk;50
@@ -96875,6 +97302,8 @@ spinnaker;30;Sail
 spinnakers;30;Sails
 spinning a web;50
 spinnings;20
+spin off;50
+spinoff;50
 Spinosaurus;50;Sail-backed dinosaur
 Spinoza;50;Baruch Spinoza, "Ethics" philosopher
 spins a web;50
@@ -96943,6 +97372,8 @@ Spitzer;40;Spitzer Space Telescope / Eliot Spitzer, NY governor
 spitzes;40;Pomeranians and other fluffy dogs
 Spitzes;0
 Spivak;40;Indian postcolonial author Gayatri Spivak (1942-)
+splash down;60
+splashdown;60
 Splatoon;40;Nintendo squid shooter
 splayed out;50
 splaying out;50
@@ -97524,6 +97955,7 @@ staked;50
 staked one's life on;50
 staked out;50
 stake one's life on;50
+stake out;50
 stakeout;50
 stakeouts;50
 stakes one's life on;50
@@ -97572,6 +98004,8 @@ stand aside;60
 stand at;30
 stand at ease;50
 stand atop;40
+stand by;50
+standby;50
 Stand by Me;60
 stand clear of the doors;60
 standee;30
@@ -97603,10 +98037,15 @@ stand-ins;50
 Standish;30;Pilgrim Miles Standish
 stand it;20
 stand next to;40
+stand off;50
+standoff;50
 stand on;40
 stand one's ground;50
+stand out;50
+standout;50
 stand over;40
 stand pat;60
+standpat;60
 stands apart;50
 stands at;30
 stands at ease;50
@@ -97721,6 +98160,8 @@ stared at;40
 stared daggers;60
 stared daggers at;60
 stared into;40
+stare down;50
+staredown;50
 stare into;40
 starer;40
 starers;40
@@ -98173,7 +98614,9 @@ steel towns;50
 steel trap;60
 steel traps;60
 steel yard;50
+steelyard;50
 steel yards;50
+steelyards;50
 Steen;30;Painter Jan Steen
 Steenburgen;50;Mary Steenburgen, Oscar-winning actress
 steens;20
@@ -98482,6 +98925,8 @@ stick to one's guns;50
 stick to one's knitting;50
 stick to the script;60
 stickum;40;Sports adhesive
+stick up;50
+stickup;50
 stick with;40
 sticky subject;50
 sticky subjects;50
@@ -98797,6 +99242,8 @@ stop baths;60
 stop in one's tracks;50
 stop-loss;60;Trading policy to limit downside
 Stop Making Sense;60
+stop over;50
+stopover;50
 stoppage time;60
 Stoppard;50;Tom Stoppard, "Rosencrantz and Guildenstern Are Dead" playwright
 stopped at;40
@@ -98925,6 +99372,12 @@ Stradivariuses;60;Fine violins
 Strads;40
 Strahan;40
 Strahovski;40;Yvonne Strahovski, "The Handmaid's Tale" actress
+straight away;50
+straightaway;50
+straight edge;50
+straightedge;50
+straight edges;50
+straightedges;50
 straighten yourself out;60
 straight from central casting;60
 straight out of central casting;60
@@ -99164,6 +99617,8 @@ strike a raw nerve;60
 strike dumb;50
 strike it rich;60
 strike one;50
+strike out;50
+strikeout;50
 strike pay dirt;60
 strike paydirt;0
 strikes a deal with;50
@@ -99276,7 +99731,9 @@ strong force;50
 stronghold;50
 strongholds;50
 Stronginthearm;40;Terry Pratchett character
+strong man;60
 strongman;60
+strong men;60
 strongmen;60
 strong suit;60
 strontium;50
@@ -100621,6 +101078,8 @@ Swiss watch;60
 Swiss watches;60
 Swit;30;Loretta Swit of "M.A.S.H."
 switch around;50
+switch back;50
+switchback;50
 switched around;50
 switched to;40
 switches around;40
@@ -100928,6 +101387,7 @@ Tafts;30
 tag;50
 Tagalog;50;Philippine language
 tag along;50;Girl Scout cookie
+tagalong;50
 Tagalongs;50;Girl Scout cookies
 Tagamet;40
 Tagaq;40;Tanya Tagaq, Inuk throat singer
@@ -101067,6 +101527,8 @@ take a staycation;50
 take a step back from;40
 take a swig;50
 take a train;40;Contrived
+take away;50
+takeaway;50
 take away from;40
 takebacks;60
 take backsies;60
@@ -101074,6 +101536,8 @@ take baths;50
 take centre stage;20
 take credit for;40
 take decisive action;60
+take down;50
+takedown;50
 take five;60
 take flak;50
 take flak for;50
@@ -101160,6 +101624,8 @@ taken to;40
 taken to its logical conclusion;60
 taken to the extreme;60
 taken to the grave;60
+take off;50
+takeoff;50
 take off after;50
 take on;40
 take one's cue from;50
@@ -101172,6 +101638,7 @@ Take On Me;60;A-ha song
 Take on Me;0
 take orders;50
 take orders from;40
+take out;50
 takeout;50
 takeout joint;60
 takeout outtake;0
@@ -101491,6 +101958,7 @@ talkaholic;40
 talkaholics;40
 talk at;40
 talk back;50
+talkback;50
 talk back to;40
 talk dirty to;60
 talked at;40
@@ -102295,6 +102763,10 @@ tea pets;50;Chinese clay figurines shaped like zodiac animals
 teapoy;30;Tea stand
 tearasder;0
 tear at;40
+tear away;50
+tearaway;50
+tear down;50
+teardown;50
 tear duct;50
 tear ducts;50
 teared;50
@@ -105222,7 +105694,12 @@ throw at;40
 throw a tantrum;50
 throw a veil over;50
 throw away;50
+throwaway;50
+throw back;50
+throwback;50
 throw darts;50
+throw down;50
+throwdown;50
 throw down one's arms;50
 thrower;40
 throwers;40
@@ -105448,6 +105925,7 @@ tidy sum;60
 tie;50
 tie a knot;30
 tie back;40
+tieback;40
 tie back to;40
 tie bar;50
 tie bars;50
@@ -106944,6 +107422,7 @@ Touareg;40;Volkswagen SUV
 Touaregs;40;Saharan Berber people
 touch a nerve;60
 touch a raw nerve;60
+touch down;60
 touchdown;60
 touchdown celebration;60
 touchdown celebrations;60
@@ -108074,6 +108553,8 @@ try on;40
 try one's best;60
 try one's best at;50
 try one's hand at;50
+try out;50
+tryout;50
 try out for;40
 try out on;40
 trypanophobe;50
@@ -108286,6 +108767,8 @@ Tulum;40;Mayan ruins on the Yucatan coast
 Tulum, Mexico;40
 Tulum Mexico;0
 tum;40;Belly
+tumble down;50
+tumbledown;50
 tumbledown shack;50
 tumbledown shacks;50
 tumbleweep;0
@@ -108322,6 +108805,8 @@ tune into;40
 tunes into;40
 tunes to;40
 tune to;40
+tune up;50
+tuneup;50
 tung;30;Tree, or Mao Tse-Tung
 Tunguska;50;Siberian site of a 1908 airburst
 Tunica albuginea testes;20
@@ -108398,8 +108883,13 @@ Turman;40;Glynn Turman, actor
 turmoiled;40
 turmoiling;40
 turmoils;40
+turn about;50
+turnabout;50
 turn a new leaf;20
+turn around;50
+turnaround;50
 turn back;50
+turnback;50
 turn back into;40
 turn back the clock;60
 turn beet red;60
@@ -108409,6 +108899,7 @@ Turnbull;40;Malcolm Turnbull, Australian prime minister
 turn card;50
 turn cards;50
 turn down;50
+turndown;50
 turned a new leaf;20
 turned back;50
 turned back into;40
@@ -108494,6 +108985,10 @@ turn-ons;50
 turn on the charm;60
 turn on the waterworks;60
 turn onto;40
+turn out;50
+turnout;50
+turn over;50
+turnover;50
 turn over a new leaf;60
 turn pale;50
 turn pro;50
@@ -108544,6 +109039,8 @@ turn to the left;50
 turn to the right;50
 turn traitor;50
 turn two;50;Complete a double play, in baseball
+turn up;50
+turnup;50
 turn up one's nose;60
 turn up one's nose at;60
 turn upside down;50
@@ -111907,6 +112404,8 @@ wakers;40
 wakes the dead;60
 wakes up to;40
 wake the dead;60
+wake up;50
+wakeup;50
 wake-up call;60
 wake-up calls;60
 Wake Up Little Susie;60
@@ -111934,8 +112433,11 @@ Walesa;0
 Waley;40;Arthur Waley, translator of Asian classics
 Walgreen;40;Charles Walgreen, drugstore chain founder
 Walgreens;50;Drugstore chain
+walk about;50
 walkabout;50
 walk and talk;60
+walk away;50
+walkaway;50
 walked and talked;60
 walked on thin ice;60
 walked out on;50
@@ -111966,13 +112468,18 @@ Walkmans;40;Sony's portable cassette players
 walk-off HR;40
 walk on thin ice;60
 walk out;50
+walkout;50
 walk out on;50
+walk over;50
+walkover;50
 walks and talks;50
 walks on thin ice;60
 walks out on;50
 walks to;40
 walks up to;40
 walks with purpose;60
+walk through;50
+walkthrough;50
 walk to;40
 walk up to;40
 Walküre;40;"Die Walküre", second opera of Wagner's Ring
@@ -112264,6 +112771,8 @@ washi tapes;50;Decorative Japanese masking tapes
 Washoe;40;Nevada county with Reno and Lake Tahoe
 wash one's hands;50
 wash one's hands of;50
+wash out;60
+washout;60
 washtub bass;50
 washtub basses;50
 WashU;40;Washington University in St. Louis, informally
@@ -114006,6 +114515,7 @@ white lotus;60
 white magic;60
 White Men Can't Jump;60
 white noise;60
+white out;60
 whiteout;60
 whiteouts;60
 white owl;50
@@ -114585,6 +115095,8 @@ wind tunnels;50
 wind turbine;50
 wind turbines;50
 Windu;40;Mace Windu, "Star Wars" Jedi
+wind up;50
+windup;50
 wind-up toy;60
 wind-up toys;60
 Windy City;60
@@ -114785,6 +115297,8 @@ Winton;40;Tim Winton, Australian novelist
 Wintour;40;Anna Wintour, Vogue editor
 Winwood;50;Steve Winwood, "Higher Love" singer
 WinZip;40;File compression software
+wipe out;50
+wipeout;50
 wire coat hanger;50
 wire coat hangers;50
 wire cutting;50
@@ -115171,6 +115685,8 @@ wore out one's welcome;50
 wore upon;40
 Worf;40
 work a room;50
+work around;50
+workaround;50
 work a treat;60
 workbench;50
 workbenches;50
@@ -115245,6 +115761,8 @@ work one's butt off;50
 work one's magic;60
 work one's magic on;60
 work one's way;50
+work out;50
+workout;50
 workplace comedy;60
 works a room;50
 works a treat;60
@@ -115269,6 +115787,8 @@ work study programs;60
 works up the courage;60
 work the night shift;60
 work-to-rule;60;The act of working only according to the strictest interpretation of written requirements and regulations
+work up;50
+workup;50
 work up the courage;60
 work wife;60
 work wives;60
@@ -115417,6 +115937,8 @@ wrangle;50
 wrangled;50
 wrangles;50
 wrangling;50
+wrap around;50
+wraparound;50
 wrap around one's little finger;50
 wrap one's mind around;60
 wrap parties;60
@@ -115467,6 +115989,8 @@ writes in;40
 writes on;40
 writes to;40
 write to;40
+write up;50
+writeup;50
 write what you know;60
 writing group;50
 writing in;40
