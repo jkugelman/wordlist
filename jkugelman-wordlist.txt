@@ -11296,6 +11296,10 @@ be taken aback;20
 be taken with;20
 betakes;40
 betaking;40
+betall;20;Pay, count out money (obsolete)
+betalled;20;Paid, counted out money (obsolete)
+betalling;20;Paying, counting out money (obsolete)
+betalls;20;Pays, counts out money (obsolete)
 beta male;40
 beta males;40
 Betamax;50;Losing videotape format
