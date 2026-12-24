@@ -5294,6 +5294,8 @@ any second now;60
 any suggestions;60
 Anything That's Part of You;50;1962 single by Elvis Presley
 anything wrong;60
+any time;50
+anytime;50
 any time soon;60
 any Tom, Dick or Harry;60
 Anytown;50;Anytown USA, the generic American burg
@@ -8572,6 +8574,7 @@ back to the drawing board;60
 Back to the Future;60
 Back to the Hotel;50;1992 rap song by N2Deep
 back up;50
+backup;50
 backup generator;60
 backup generators;60
 backup light;50
@@ -28095,6 +28098,7 @@ D'ohs;40
 dohyō;40;Sumo wrestling ring
 dohyos;40;Sumo wrestling rings
 do I;50
+Doi;20
 do I care?;60
 do I dare;60
 Do I Do;30;Stevie Wonder song
@@ -33634,6 +33638,8 @@ Everybody Poops;60
 Everybody's;40;Possessive of everybody
 everybody's a comedian;60
 everybody's a critic;60
+every day;50
+everyday;50
 Everyday Is a Winding Road;60;1996 single by Sheryl Crow
 everyday life;50
 Every Frame a Painting;60
@@ -101171,6 +101177,8 @@ takeout joint;60
 takeout outtake;0
 takeout place;50
 takeouts;40;Restaurant orders
+take over;50
+takeover;50
 takeover targets;50
 take pains;50
 Takeru;40;Takeru Kobayashi, competitive eater
