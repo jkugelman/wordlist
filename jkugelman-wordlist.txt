@@ -40937,6 +40937,10 @@ give a wide berth;60
 give a wrong idea;20
 give ear;40
 give ear to;40
+give 'em a hand;60
+Give 'em Hell, Harry!;50;1975 film by Steve Binder, Peter H. Hunt
+give 'em hell Harry;0
+Give 'em Hell, Harry;0
 give ground;50
 give it a go;60
 give it a rest;60
