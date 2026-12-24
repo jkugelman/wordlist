@@ -50987,6 +50987,8 @@ Inca Trail;50
 incaution;30
 incenses;30
 incent;30
+incenter;30;Center of the inscribed circle of a triangle
+incenters;30;Centers of the inscribed circles of triangles
 incept;30
 Inception;60
 inceptive;30
@@ -82923,6 +82925,7 @@ quilting bee;50
 quilting bees;50
 Quimby;50;Ramona Quimby, Beverly Cleary heroine / Mayor Quimby of "The Simpsons"
 Quin;40;Tegan Quin of Tegan and Sara, or Ann Quin, British novelist
+quincentennial;50
 Quincy;50;Quincy Jones, producer, or the Massachusetts city
 Quincy Jones;60
 Quindlen;40;Anna Quindlen, columnist and novelist
