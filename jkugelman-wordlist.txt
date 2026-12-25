@@ -70367,6 +70367,7 @@ NBCUniversal;40;Media conglomerate
 NBD;40;Texter's "It's fine"
 NBS;20
 NBW;20
+NC-17;50;Movie rating
 NCAA;50
 NCAA basketball;60
 NCAA bracket;60
@@ -78571,6 +78572,8 @@ Pfizer;50;Vaccine maker
 PFLAG;40;LGBTQ advocacy organization
 PFP;20;Profile picture
 PFPs;20;Profile pics, in internet slang
+PG;50;Movie rating
+PG-13;50;Movie rating
 PGA;40
 PGA Championship;50
 PGA Championships;50
