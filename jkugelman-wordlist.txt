@@ -4243,6 +4243,7 @@ amniotes;30
 am not;40;Playground retort
 amo;40
 Amoco;50
+Amodei;40;Dario Amodei, AI researcher and CEO of Anthropic
 Amodio;40;Matt Amodio, Jeopardy! champion
 Amon;30;Amon Carter, Texas publisher / Egyptian god, variant of Amun
 Among Us;60
@@ -25059,6 +25060,7 @@ Darin;40;"Mack the Knife" singer Bobby Darin
 daring to;40
 daring to dream;60
 Dario;40;Filmmaker Argento
+Dario Amodei;60;AI researcher and CEO of Anthropic
 Dario Franchitti;30;British motor racing driver
 Darius;40;Darius the Great, Persian king / Darius Rucker, singer
 Darius I;40
