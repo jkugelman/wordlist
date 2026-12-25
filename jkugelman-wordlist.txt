@@ -15062,6 +15062,7 @@ buche de Noel;50;Yule log cake (bûche de Noël)
 Buchi;40;Buchi Emecheta, Nigerian novelist
 Buchner;40;Eduard Buchner, Nobel chemist / Georg Büchner, German playwright
 Buchwald;40;Art Buchwald, humor columnist
+Buck 22;40;Country-rap ("hick-hop") artist
 buckaroo;60
 Buckcherry;40;"Sorry" rock band
 bucked for a promotion;50
@@ -47062,6 +47063,7 @@ Hicham El Guerrouj;60;Hicham El Guerrouj, mile run world record holder
 Hickam;40;Homer Hickam, "Rocket Boys" author
 Hickenlooper;50;John Hickenlooper, Colorado senator
 Hick from French Lick;60;Nickname for basketball player Larry Bird
+hick-hop;60;Country rap
 Hickok;40;Wild Bill Hickok, Old West gunfighter
 hick town;50
 hick towns;50
