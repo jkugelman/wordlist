@@ -3378,6 +3378,8 @@ allied with;40
 allies with;40
 alligator;50
 alligators;50
+alligator wrench;60;Pipe wrench having a flaring jaw with teeth on one side
+alligator wrenches;60;Pipe wrenches having flaring jaws with teeth on one side
 All I Have to Give;50;1998 single by Backstreet Boys
 Alliluyeva;20;Stalin's wife
 all in a;20
