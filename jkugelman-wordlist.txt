@@ -31356,6 +31356,9 @@ eins;40
 Einstein;50;Albert Einstein, relativity physicist
 Einsteinian;50;Of relativity physics
 Einsteins;40;Geniuses, informally
+Einstein's general theory of relativity;60
+Einstein's special theory of relativity;60
+Einstein's theory of relativity;60
 E-I-O;20
 eir;20
 Éire;40
@@ -39920,6 +39923,7 @@ General Pershing;60
 general public;60
 general rule;60
 General Sherman;50
+general theory of relativity;60
 General Tso;60
 General Tso's;60
 General Tso's chicken;60
@@ -97031,6 +97035,7 @@ special requests;50
 special snowflake;60
 special snowflakes;60
 special thanks;50
+special theory of relativity;60
 specialty coffee;50
 specie;30;Metallic money, coin as opposed to banknote
 spec op;40
@@ -104741,6 +104746,7 @@ the Open Era;40
 the opera;30
 Theophilus;40;Addressee of the Gospel of Luke
 theory of omission;60;Hemingway's theory on writing
+theory of relativity;60
 the O's;40;The Orioles
 the Oscars;40
 Theosophist;50;Follower of Blavatsky's mysticism
@@ -116070,6 +116076,7 @@ WVU;40
 WWE;40
 WWE Afterburn;60;WWE weekly recap program
 WWE Raw;60
+WWE Superstars;50;Professional wrestling television program (2009-2011)
 WWF;40
 WWI;50
 WWI era;40
