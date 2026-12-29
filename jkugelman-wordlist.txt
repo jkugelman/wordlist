@@ -78253,12 +78253,28 @@ Opels;40
 open 24/7;50
 open 24 hours;60
 open 24 hours a day;60
+open A;30
 OpenAI;60
-open-air stadiums;50
+open-air market;60
+open-air marketplace;60
+open-air marketplaces;60
+open-air markets;60
+open-air stadium;60
+open-air stadiums;60
 open-air street market;60
 open-air street markets;60
+open-air theater;60
+open-air theaters;60
+open an account;50
+open an account with;20
 open-and-shut case;60
 open-and-shut cases;60
+open A tuning;40
+open audition;60
+open auditions;60
+open B;30
+open-back dress;60
+open-back dresses;60
 open bar;50
 open bars;50
 open beta;60
@@ -78269,9 +78285,17 @@ open book exam;0
 open-book exams;60
 open book exams;0
 open books;50
+open B tuning;40
+open C;30
+open carry;50
+open C tuning;40
+open D;30
 open data;40
 open debate;50
 open debates;50
+open D tuning;40
+open E;30
+opened an account;50
 opened an IRA;20
 opened fire;50
 opened fire on;40
@@ -78284,18 +78308,23 @@ opened Pandora's box;60
 opened up to;40
 open-end;40;Like a fund or loan that can be added to
 openest;30
+open E tuning;40
+open F;30
 open field tackle;50
 open field tackles;50
 open fire;50
 open fire on;40
 open F tuning;40
+open G;30
 open grill;50
+open G tuning;40
 open heart surgery;60
 open house;60
 open houses;60
 open in;40
-opening bid;50
-opening bids;50
+opening an account;50
+opening bid;60
+opening bids;60
 opening fire;50
 opening fire on;40
 opening in;40
@@ -78345,6 +78374,7 @@ open onto;40
 open other end;50
 open other side;50
 open Pandora's box;60
+opens an account;50
 open secret;60
 open secrets;60
 opens fire;50
