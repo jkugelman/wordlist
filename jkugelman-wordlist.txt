@@ -6694,6 +6694,7 @@ and I'm here for it;60
 and I'm so here for it;60
 and I never will;60
 and I repeat;60
+and I was like;60
 And Justice for All;60
 And Just Like That...;60
 And Just Like That;0
@@ -17561,11 +17562,13 @@ build a better mousetrap;60
 build a consensus;50
 build a fire;50
 build consensus;60
+build credit;50
 building a consensus;50
 building a fire;50
 building block;50
 building blocks;50
 building consensus;60
+building credit;50
 building on;40
 building support;50
 building up momentum;50
@@ -17576,6 +17579,7 @@ build or buy decision;60
 builds a consensus;50
 builds a fire;50
 builds consensus;60
+builds credit;50
 builds on;40
 builds up momentum;50
 build up;50
@@ -17584,6 +17588,7 @@ build up momentum;50
 built a consensus;50
 built a fire;50
 built consensus;60
+built credit;50
 built-in bra;60
 built-in bras;60
 built into;40
@@ -63687,6 +63692,12 @@ like the dickens;60
 like this;60
 like to;40
 Like Water for Chocolate;60
+like what?;60
+like what;0
+like what, for instance?;60
+like what for instance;0
+like what you see?;60
+like what you see;0
 like you wouldn't believe;60
 liking a lot;50
 Likud;30;Israeli right-wing political party
