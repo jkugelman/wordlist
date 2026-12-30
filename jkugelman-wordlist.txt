@@ -2191,14 +2191,14 @@ $64 question;40
 7-inch singles;50
 7-iron;40;Golf club
 7-irons;40;Golf clubs
-7-layer;40
+7-layer;50
 7-layer bar;50
 7-layer bars;50
 7-layer burrito;60
 7-layer burritos;60
-7-layer cake;40
-7-layer cakes;40
-7-layer cookie;40
+7-layer cake;50
+7-layer cakes;50
+7-layer cookie;50
 7-layer cookies;50
 7-layer dip;60;Tex-Mex appetizer
 7-layer dips;60;Tex-Mex appetizers
@@ -62048,6 +62048,8 @@ lay claim to;40
 lay dormant;50
 lay down one's arms;50
 Laye;40;Camara Laye, Guinean novelist
+layer cake;60
+layer cakes;60
 layered bangs;60
 lay flat;50
 lay in;30;Stock up on
@@ -79596,7 +79598,7 @@ Ozick;40;Writer Cynthia Ozick, one of the greatest American writers per David Fo
 Ozma;20;Princess Ozma of Oz
 ozoned;40
 ozone hole;50
-ozone layer;50
+ozone layer;60
 ozones;40;Treats with ozone
 ozoning;40
 Ozploitation;50;Aussie exploitation cinema
