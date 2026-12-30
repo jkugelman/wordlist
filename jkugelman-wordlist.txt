@@ -12687,6 +12687,8 @@ Beaumont;40;Francis Beaumont, Jacobean playwright / Texas city
 Beaumont, Texas;50
 Beauregard;40;P. G. T. Beauregard, Confederate general
 Beauregarde;50;Violet Beauregarde, gum-chewing Wonka kid
+beautuber;60;Beauty YouTuber
+beautubers;60;Beauty YouTubers
 Beauty and the Beast;60
 Beautyblender;50;Makeup sponge brand
 Beautyblenders;40;Makeup sponges
@@ -98361,6 +98363,8 @@ skin care routines;60
 Skinemax;60
 skin flick;60
 skin flicks;60
+skinfluencer;60;Skincare influencer
+skinfluencers;60;Skincare influencers
 skin game;60
 skin games;60
 skinhead;10
