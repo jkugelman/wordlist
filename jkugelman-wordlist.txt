@@ -72618,8 +72618,10 @@ murder in the 1st degree;60
 murder map;60;Conspiracy board
 murder maps;60
 murder one;50
+Murdle;60;Daily murder mystery logic puzzle by G.T. Karber
 Murdoch;50;Rupert Murdoch, media mogul / Iris Murdoch, novelist
 Murdock;40;Matt Murdock, Daredevil's alter ego
+Murdoku;60;Murder mystery logic puzzle by Manuel Garand
 murex;20;Type of sea snail
 murexes;20
 Murfreesboro;50;Tennessee city
