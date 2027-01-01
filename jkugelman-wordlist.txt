@@ -18204,6 +18204,8 @@ Byblos;40;Ancient Phoenician city
 by check;50
 by default;50
 bye;50
+by ear;50
+b. year;20
 Byelorussia;50;Old name for Belarus
 Byelorussian;40;Belarusian, formerly
 Byelorussians;40;Belarusians, old-style
@@ -31465,6 +31467,7 @@ do the dirty on;60
 do the dirty work;60
 do the Lord's work;60
 do the right thing;60
+Do the Right Thing;60
 do the splits;50
 do the thing;60;"Go for it"
 do the trick;60
@@ -62265,6 +62268,8 @@ leaning to;40
 Leaning Tower;60
 Leaning Tower of Pisa;60
 lean into;40
+lean, mean, fighting machine;60
+lean mean fighting machine;0
 LeAnn;40;LeAnn Rimes, country singer
 Leanna;40
 Leanne;40
